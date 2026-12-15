@@ -1,4 +1,6 @@
 # Scoregap
+
+**[Download the runnable v0.2.0 source ZIP](https://github.com/dots1355/scoregap-eval/releases/download/v0.2.0/scoregap-v0.2.0.zip).** Extract it before running the commands below. The v0.2.0 tag and GitHub’s automatic source archives contain documentation only.
 **Your model won on the rows that showed up. Would it win on the whole test?**
 
 Scoregap audits a binary leaderboard against its official task list. It flags when a lead could flip, computes exact bounds without guessing why data is missing, and creates a standalone HTML report. No dependencies, uploads, or API keys.
