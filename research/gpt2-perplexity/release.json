@@ -1,0 +1,35 @@
+{
+  "torch": "2.9.1+cpu",
+  "transformers": "5.27.1",
+  "windows": [
+    {
+      "start": 0,
+      "stop": 1024,
+      "actual": 1023,
+      "tutorial": 1023,
+      "mean": 2.818739652633667,
+      "direct_nll": 2883.570556640625
+    },
+    {
+      "start": 512,
+      "stop": 1536,
+      "actual": 512,
+      "tutorial": 511,
+      "mean": 3.4939699172973633,
+      "direct_nll": 1788.9127197265625
+    },
+    {
+      "start": 1024,
+      "stop": 1537,
+      "actual": 1,
+      "tutorial": 0,
+      "mean": 0.8797988295555115,
+      "direct_nll": 0.8797988295555115
+    }
+  ],
+  "token_ids_json_sha256": "c64fc5f28ed37670246f4d55d3d315dad9d4805d2a24c71a2a8b95668aed1ab4",
+  "actual_nll": 3.042554085414546,
+  "tutorial_nll": 3.0436696821272453,
+  "actual_ppl": 20.95870525614852,
+  "tutorial_ppl": 20.982099765827442
+}
