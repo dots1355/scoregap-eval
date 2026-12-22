@@ -1,0 +1,65 @@
+{
+  "claims_without_export": [],
+  "failed_runs": [
+    {
+      "reasons": [
+        "out_of_roster_ids"
+      ],
+      "run": "demo"
+    }
+  ],
+  "ok": false,
+  "require_complete": false,
+  "roster_size": 4,
+  "runs": {
+    "demo": {
+      "count_checks": {
+        "export_passed": {
+          "actual": 1,
+          "claimed": 1,
+          "matches": true
+        },
+        "export_rows": {
+          "actual": 4,
+          "claimed": 4,
+          "matches": true
+        },
+        "roster_passed": {
+          "actual": 1,
+          "claimed": 1,
+          "matches": true
+        }
+      },
+      "duplicate_ids": [],
+      "error_ids": [
+        "c"
+      ],
+      "excluded_ids": [],
+      "explicit_unknown_ids": [],
+      "export_passed": 1,
+      "export_rows": 4,
+      "fixed_roster_bounds": {
+        "denominator": 4,
+        "high_passes": 3,
+        "low_passes": 1
+      },
+      "matched_ids": 3,
+      "missing_ids": [
+        "d"
+      ],
+      "out_of_roster_ids": [
+        "x"
+      ],
+      "roster_failed": 1,
+      "roster_passed": 1,
+      "scored_ids": 2,
+      "unscored_roster_count": 2
+    }
+  },
+  "schema_version": 1,
+  "sha256": {
+    "claims": "934b3ab6d90737d983ffcad1675baf2ebae3503e747ccb023953be2b2703c60f",
+    "results": "b98adb222b8a5a27d8b138c192861e600d447c74c50be3fd7bfaa53fadf3345c",
+    "roster": "ba841ff06b86f1768b5268d4a67a0ade45cf08596123c7a99d105ff644646f8c"
+  }
+}

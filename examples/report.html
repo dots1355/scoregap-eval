@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scoregap · Benchmark coverage</title>
+<style>
+:root { color-scheme: light; color:#13223b; background:#f3f6fc; font: 16px system-ui,sans-serif; }
+body { margin:0; }
+main { max-width:1024px; margin:auto; padding:clamp(18px,5vw,62px); }
+header { color:#fff; background:#142d61; padding:clamp(24px,4vw,48px); border-radius:20px; }
+h1 { margin:.12em 0; font-size:clamp(36px,8vw,65px); letter-spacing:-.06em; }
+h2 { margin-top:2em; letter-spacing:-.03em; }
+.eyebrow { text-transform:uppercase; letter-spacing:.13em; font-size:.75rem; font-weight:700; color:#aee8eb; }
+.badge { display:inline-block; padding:8px 13px; border-radius:9px; background:#e1f7f4; color:#083f43; font-weight:700; }
+.scroll { overflow:auto; border:1px solid #dce4f0; border-radius:12px; background:white; }
+table { width:100%; border-collapse:collapse; font-variant-numeric:tabular-nums; }
+th,td { padding:12px 14px; border-bottom:1px solid #dce4f0; text-align:left; }
+th { background:#eaf1fb; font-size:.85rem; }
+tr:last-child td { border-bottom:0; }
+p { line-height:1.55; }
+footer { margin-top:2em; color:#415170; }
+</style><main>
+<header><div class="eyebrow">Fixed-roster audit</div><h1>Scoregap</h1>
+<p>Could missing results change who won?</p>
+<span class="badge">1 of 3 pairwise leads could flip</span></header>
+<h2>Coverage and score bounds</h2><div class="scroll"><table><thead><tr><th scope="col">Run</th><th scope="col">Known outcomes</th><th scope="col">Unknown</th><th scope="col">Known-only score</th><th scope="col">Fixed-roster floor</th><th scope="col">Ceiling</th></tr></thead><tbody><tr><td>Steady</td><td>100 / 100</td><td>0</td><td>80.0%</td><td>80.0%</td><td>80.0%</td></tr><tr><td>Fast</td><td>50 / 100</td><td>50</td><td>90.0%</td><td>45.0%</td><td>95.0%</td></tr><tr><td>Baseline</td><td>100 / 100</td><td>0</td><td>25.0%</td><td>25.0%</td><td>25.0%</td></tr></tbody></table></div>
+<h2>Head-to-head</h2><div class="scroll"><table><thead><tr><th scope="col">Run A</th><th scope="col">Run B</th><th scope="col">A − B</th><th scope="col">Possible result</th><th scope="col">Can flip known-only lead?</th></tr></thead><tbody><tr><td>Steady</td><td>Fast</td><td>-15.0 to +35.0 pp</td><td>Either can win</td><td>Yes</td></tr><tr><td>Steady</td><td>Baseline</td><td>+55.0 to +55.0 pp</td><td>A wins</td><td>No</td></tr><tr><td>Fast</td><td>Baseline</td><td>+20.0 to +70.0 pp</td><td>A wins</td><td>No</td></tr></tbody></table></div>
+<footer>Bounds treat unknown outcomes as either pass or fail; known failures never change.
+They are not statistical confidence intervals. If a benchmark counts missing cases as failures, use the fixed-roster floor.
+Verdicts use exact arithmetic; displayed values are rounded.</footer></main></html>
