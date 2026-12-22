@@ -1,0 +1,49 @@
+{
+  "claims_without_export": [],
+  "failed_runs": [
+    {
+      "reasons": [
+        "out_of_roster_ids"
+      ],
+      "run": "MiniMax M2.5"
+    }
+  ],
+  "ok": false,
+  "require_complete": false,
+  "roster_size": 300,
+  "runs": {
+    "MiniMax M2.5": {
+      "count_checks": {},
+      "duplicate_ids": [],
+      "error_ids": [],
+      "excluded_ids": [],
+      "explicit_unknown_ids": [],
+      "export_passed": 203,
+      "export_rows": 297,
+      "fixed_roster_bounds": {
+        "denominator": 300,
+        "high_passes": 207,
+        "low_passes": 203
+      },
+      "matched_ids": 296,
+      "missing_ids": [
+        "mrdoob__three.js-25687",
+        "mrdoob__three.js-26589",
+        "mrdoob__three.js-27395",
+        "tokio-rs__tokio-7139"
+      ],
+      "out_of_roster_ids": [
+        "mrdoob__three"
+      ],
+      "roster_failed": 93,
+      "roster_passed": 203,
+      "scored_ids": 296,
+      "unscored_roster_count": 4
+    }
+  },
+  "schema_version": 1,
+  "sha256": {
+    "results": "98b00134466286f75d65d4b55f980d0f0bd471b6a0c5c9ad784265586314f01e",
+    "roster": "4abd6e7a0eef3bccd97a1849605a28f06335d65455de074590a731cbaf15c68d"
+  }
+}
