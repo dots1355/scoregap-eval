@@ -16,3 +16,19 @@ python -m scoregap.audit examples/audit/roster.csv examples/audit/results.csv \
   --claims examples/audit/claims.csv > audit.json
 ```
 演示的汇总数全部对得上，程序仍会因名册外记录返回 1。JSON 会分别列出缺记录、名册外、重复、未评分错误、明确排除和未知状态。加 `--require-complete` 时，未评分也会使检查失败。旧版榜单命令不变；输入逐题原始状态，不要从汇总分反推。
+
+## 前 k 名：缺失结果与排名变化
+
+```sh
+python -m scoregap.topk examples/topk/roster.csv examples/topk/results.csv \
+  --runs examples/topk/runs.csv --k 2 --tie shared
+```
+
+`--runs` 是只有一列 `run` 的计划参评名单，包括完全没有导出记录的参评者。
+不提供该文件时，只比较结果表中出现过的参评者。三个并列规则：
+`shared` 仅统计得分严格高于目标者的名次；
+`conservative` 将并列者也计为领先；
+`fixed` 按计划名单顺序打破并列，必须提供名单。
+输出最优和最差名次（中间名次不保证均可达到）及跌出前 k 名所需的最少新增通过项和任务 ID。
+未列出的未知项仅在这个假设组合中视为失败，不代表真实结果。
+若组合为 null，说明在这些假设下不可能跌出前 k 名。
