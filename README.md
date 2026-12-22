@@ -43,3 +43,30 @@ The example exits **1** even though all three claimed counts reconcile: four exp
 - Exit 0 for structural checks passed; 1 for extras, duplicates, mismatched or orphan claims; 2 for invalid inputs. Add `--require-complete` to make any unscored roster task fail the gate.
 - A duplicate ID is still matched to the roster but its outcomes are quarantined. SHA-256 fingerprints identify the inputs used to produce the deterministic report.
 - The public MiniMax replay in `examples/reproduce_minimax.py` needs network access. From the project root run `python -m examples.reproduce_minimax`. It intentionally exits 1: 297 export rows match only 296 of 300 official IDs. The bundled JSON captures the observed discrepancy, not the missing results or an official ranking correction. [Pinned export](https://github.com/SWE-bench/experiments/blob/40f164d5b8f1d249bf95a6df8b74b577fd8e519d/evaluation/multilingual/20260216_mini-v2.0.0a0_minimax-2-5/per_instance_details.json) · [official roster](https://huggingface.co/datasets/SWE-bench/SWE-bench_Multilingual).
+
+## Top-k uncertainty and exclusion witnesses
+
+```sh
+python -m scoregap.topk examples/topk/roster.csv examples/topk/results.csv \
+  --runs examples/topk/runs.csv --k 2 --tie shared
+```
+
+An explicit planned-run CSV has a single `run` column. Unlike the ordinary
+ranking command, this command includes runs with zero returned rows when a
+manifest is supplied. Otherwise the scope is explicitly observed runs only.
+Every run shares the same nonempty, unweighted binary task roster. Unknown
+slots are unconstrained, and counts describe the frozen input, not a model
+population.
+
+Rank is 1 plus the number of runs ahead. `shared` counts only strictly higher
+scores, `conservative` counts ties ahead of the focal run, and `fixed` breaks
+ties by manifest order (earlier first). Fixed ties require `--runs`.
+The two rank endpoints are each attainable; intermediate ranks need not be.
+A guaranteed top-k result means the worst rank is at most k.
+
+For each run, an exclusion witness lists the fewest unknown outcomes that
+would have to pass to move it outside the top k. All other unknown outcomes
+are assigned fail **only in that hypothetical completion**. A null witness
+means exclusion is impossible under these assumptions, not that the real
+missing results were successful. The JSON includes SHA-256 of the exact
+input bytes read. Exit 0 means a valid report; 2 means invalid input.
