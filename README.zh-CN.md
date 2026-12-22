@@ -1,9 +1,9 @@
 # Scoregap：榜单漏题时，谁还领先？
 
-**[下载可运行的 v0.2.0 源码压缩包](https://github.com/dots1355/scoregap-eval/releases/download/v0.2.0/scoregap-v0.2.0.zip)。** 解压后再运行下方命令。v0.2.0 标签和 GitHub 自动生成的源码压缩包只包含说明文档。
+**获取源码：** 克隆本仓库（`git clone https://github.com/dots1355/scoregap-eval.git`），或下载当前分支的源码 ZIP。历史 v0.2.0 版本请使用[可运行的独立 ZIP](https://github.com/dots1355/scoregap-eval/releases/download/v0.2.0/scoregap-v0.2.0.zip)，该标签自动生成的源码包只含说明文档。
 给工具两份 CSV：官方题目名册、逐题成败记录。它会检查重复和名册外的题，列出有效覆盖率，并标出哪些表面领先在缺失结果补齐后可能翻盘。明确失败和未知结果不会混算。
 
-解压后在项目目录运行：
+克隆或解压后在项目目录运行：
 ```sh
 python -m scoregap examples/roster.csv examples/results.csv --html scoregap.html
 ```
