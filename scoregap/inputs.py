@@ -4,7 +4,8 @@ from collections.abc import Iterator
 from pathlib import Path
 
 
-def records(path: Path, fields: tuple[str, ...]) -> Iterator[tuple[int, list[str]]]:
+def records(path: Path, fields: tuple[str, ...], *,
+            require_trimmed: bool = False) -> Iterator[tuple[int, list[str]]]:
     with path.open(encoding="utf-8-sig", newline="") as handle:
         reader = csv.reader(handle, strict=True)
         header = next(reader, None)
@@ -16,6 +17,8 @@ def records(path: Path, fields: tuple[str, ...]) -> Iterator[tuple[int, list[str
                 continue
             if len(row) != len(fields) or not all(value.strip() for value in row):
                 raise ValueError(f"{path}:{reader.line_num}: empty field or wrong number of columns")
+            if require_trimmed and any(value != value.strip() for value in row):
+                raise ValueError(f"{path}:{reader.line_num}: leading or trailing whitespace in field")
             yield reader.line_num, [row[i].strip() for i in order]
 
 
