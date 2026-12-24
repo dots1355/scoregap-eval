@@ -70,3 +70,71 @@ are assigned fail **only in that hypothetical completion**. A null witness
 means exclusion is impossible under these assumptions, not that the real
 missing results were successful. The JSON includes SHA-256 of the exact
 input bytes read. Exit 0 means a valid report; 2 means invalid input.
+
+## Mixed binary reward groups (planned rollout audit)
+
+A mean reward of 0.5 does not tell you how many rollout groups have both a
+pass and a fail. Audit **one declared binary task metric** over a frozen
+planned group/slot roster, including groups with no returned results:
+
+```sh
+python -m scoregap.groups examples/groups/roster.csv examples/groups/results.csv \
+  --metadata examples/groups/metadata.json
+# Optional: a trusted exact pass count for the same full roster and scoring context
+python -m scoregap.groups examples/groups/roster.csv examples/groups/results.csv \
+  --metadata examples/groups/metadata.json --exact-total examples/groups/exact-total.json
+```
+
+- Roster columns: `group_id,slot_id,family`. Each group-slot pair is unique;
+  a group belongs to exactly one family. A singleton cannot be mixed.
+  Fields must be nonempty and without leading/trailing whitespace; IDs are
+  not silently normalized.
+- Result columns: `group_id,slot_id,outcome`. Only `pass` and `fail` are known
+  binary values. `unknown`, `error`, `invalid`, `not_run`, `excluded`,
+  `required_scorer_missing`, and an absent row remain distinct unknown
+  statuses. If a failure or timeout counts as 0 under the frozen scoring
+  policy, explicitly export `fail`. Off-roster and duplicate rows fail.
+- Freeze eligibility before scoring. A genuinely non-applicable slot is
+  not part of the planned binary universe. An excluded *planned* slot in
+  this audit is still in the denominator as an unknown hypothetical
+  completion, not silently removed.
+- This is not an importer for raw reward heads, composite rewards, normalized
+  advantages, or arbitrary float scores. A missing required scoring head
+  must never be converted to a known value via fallback arithmetic. A
+  legitimately non-applicable head may be omitted by the upstream frozen
+  policy, but the resulting metric must still be binary. The tool cannot
+  verify upstream head applicability, reward validity, or same-start state.
+
+The required metadata JSON follows [this example](examples/groups/metadata.json).
+Copy the schema, replacing all example declarations with the actual run ID,
+metric ID/definition, scorer/config identity, stage (e.g. pre- or post-filter),
+known-value policy, and SHA-256 values of the actual CSV bytes. Keep
+`metric_kind` as `final_scalar_binary`, `denominator` as `planned_slots` and
+`schema_version` as the integer 1. Record the context before interpreting
+results; bind both CSV snapshots when exporting. To obtain a byte hash:
+```sh
+python -c "import hashlib,sys; print(hashlib.sha256(open(sys.argv[1],'rb').read()).hexdigest())" roster.csv
+```
+
+Only constrain the audit if you have an independently trustworthy **exact
+integer** pass count on the full same-stage planned roster. The
+[exact-total receipt](examples/groups/exact-total.json) uses the identical
+context plus planned slot count and total passes. Do not substitute a
+rounded mean, per-head total, post-filter total, or another run's value.
+Matching metadata and hashes check declared consistency, not authenticity,
+completeness of upstream provenance, or semantic correctness.
+
+In the synthetic example, two groups of four each have one known fail.
+The other six outcomes are unresolved. The unconditional mixed count is
+0–2. A trusted exact 4/8 pass count forces both groups to be mixed. Each
+family remains separately reported with **unconditional** bounds; the
+tool does not allocate the aggregate to families. Both global endpoints
+are attainable under the stated assumptions, but intermediate counts
+need not be. No probabilities or claims of a learning effect are implied.
+The JSON separates observed mixed groups, complete groups, known/unknown
+slots and status counts, with input hashes. Exit 0 means a valid report;
+2 means invalid input or a constrained computation above the work limit
+(250,000 DP states or 20 million group-state combinations).
+For large incomplete rosters, omit the optional exact total to use the
+linear unconstrained calculation. Use `--summary-only` to omit per-group
+rows while retaining overall and family counts.
