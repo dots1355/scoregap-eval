@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+range-cache/
+shard*.json
+shard*-audit/
+*.log
