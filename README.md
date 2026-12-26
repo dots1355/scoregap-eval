@@ -138,3 +138,69 @@ slots and status counts, with input hashes. Exit 0 means a valid report;
 For large incomplete rosters, omit the optional exact total to use the
 linear unconstrained calculation. Use `--summary-only` to omit per-group
 rows while retaining overall and family counts.
+
+### Paired label audit
+
+Compare two binary scorers' recorded outcomes on **the same declared
+group/slot roster**, retaining both scoring contexts:
+
+```sh
+python -m scoregap.paired examples/paired/roster.csv examples/paired/a.csv examples/paired/b.csv \
+  --metadata-a examples/paired/metadata-a.json --metadata-b examples/paired/metadata-b.json \
+  --by-family
+```
+
+The CSV and version-1 metadata formats are the same as for `scoregap.groups`.
+Both receipts must match the exact roster and their own results bytes, and
+declare the same run, stage, denominator and binary metric kind. The scorer,
+metric definition and known-value policy can differ and are returned separately:
+different labels need not measure the same construct. Alignment by declared
+IDs and hashes cannot certify that outputs really came from the same run.
+Rows omitted from an export are `absent`, not implicit failures. Result order
+does not matter. Use the frozen roster to define which slots are in scope;
+do not insert structurally inapplicable slots merely to make exports rectangular.
+
+The report uses A for the first results file, B for the second:
+
+- `slot_status_pairs` preserves all status pairs, including absent and invalid;
+  `both_known_slot_pairs` is restricted to pass/fail on both sides.
+- `slot_completion_bounds` gives sharp count endpoints for mismatches,
+  A-only passes, B-only passes, and the signed pass-count difference B−A.
+  Each non-pass/fail status hypothetically completes independently to 0 or 1.
+  Endpoints for different metrics need not be simultaneously attainable.
+- `mixed_status_pairs` classifies each whole group as mixed (both pass and
+  fail already present), nonmixed (no completion can be mixed), or unresolved.
+  A singleton is always nonmixed; an incomplete group can already be mixed.
+  `mixed_status_completion_bounds` uses mixed as the positive event, not pass.
+- `both_complete_group_mixed_pairs` is a different cohort: every slot is
+  pass/fail in both files. The corresponding slot table and number of groups
+  with any slot disagreement are reported separately. `groups_with_any_slot_disagreement_bounds`
+  describes all registered groups.
+- `both_known_slot_offset` reports how opposite directions offset in the net
+  difference: pooled offset = two times the smaller directional disagreement
+  count; within-group offset = sum of this quantity separately by group;
+  between-group offset = pooled minus within-group. This is descriptive
+  arithmetic over known slot pairs, not a gradient measure.
+
+The default report includes aggregates only. `--by-family` adds one aggregate
+per exact roster family. No ground-truth judgment, verifier superiority,
+training readiness, sampling confidence interval, or learning guarantee is
+inferred. A paired label discrepancy indicates where to investigate, not
+which label is correct. Percentages and bounds must retain their corresponding
+cohort denominator. The published [OpenR1 case study](research/openr1-label-audit/)
+demonstrates why this separation matters for retained labels; it does not
+establish the original rollout plan.
+
+Family matrices and bound endpoints add to the overall counts. The pooled and
+between-group offsets need not: opposite differences can also cancel across
+families. Exit 0 means a valid report, not a quality pass; exit 2 means invalid
+inputs. Memory use grows with the roster size (the CLI loads one roster and
+both aligned outcomes); the aggregate-only Python API `PairAudit.add` accepts
+one already-aligned group at a time and keeps no IDs.
+
+To check against the published OpenR1 aggregate, use the exact projections
+reproduced via [the case-study instructions](research/openr1-label-audit/REPRODUCE.md)
+and run `python -m examples.paired.verify_openr1 PROJECTION_DIRECTORY` from
+the repository root. This optional offline check verifies the 39 pinned
+projection hashes and compares aggregate counters for all three scorer pairs.
+It rejects altered projection bytes and does not export row-level data.
