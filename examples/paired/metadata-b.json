@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "context": {
+    "run_id": "synthetic-paired-fixture-v1",
+    "metric_id": "answer_validity_b",
+    "metric_definition": "synthetic declared binary answer label, not independent truth",
+    "scorer_id": "fixture-b",
+    "stage": "synthetic-frozen-outputs",
+    "known_value_policy": "only pass/fail known; absent or other statuses unresolved",
+    "roster_sha256": "5d12b40be3537a61a96bf561c716e4836e495e9aa17350749ab1fc4637a5e120",
+    "metric_kind": "final_scalar_binary",
+    "denominator": "planned_slots"
+  },
+  "results_sha256": "2e85878cc569df3d188373157f3416f20c17ce3831b9f8c64707c5e18c5fcf14"
+}

@@ -1,0 +1,8 @@
+group_id,slot_id,outcome
+g1,1,pass
+g1,2,fail
+g2,1,pass
+g2,2,fail
+g2,3,required_scorer_missing
+g3,1,not_run
+g4,1,pass

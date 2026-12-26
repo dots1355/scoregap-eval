@@ -1,0 +1,9 @@
+group_id,slot_id,family
+g1,1,math
+g1,2,math
+g2,1,code
+g2,2,code
+g2,3,code
+g3,1,math
+g4,1,code
+g4,2,code
