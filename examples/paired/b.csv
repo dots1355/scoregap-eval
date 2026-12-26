@@ -1,0 +1,8 @@
+group_id,slot_id,outcome
+g4,2,pass
+g3,1,pass
+g2,3,pass
+g2,2,fail
+g2,1,pass
+g1,2,pass
+g1,1,fail

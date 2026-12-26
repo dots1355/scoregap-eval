@@ -92,16 +92,27 @@ def load_slots(roster, results):
         slots[slot] = "absent"
     if not groups:
         raise ValueError("roster: expected at least one planned slot")
-    for line, (group, slot, outcome) in records(results, ("group_id", "slot_id", "outcome"), require_trimmed=True):
-        if group not in groups or slot not in groups[group][1]:
-            raise ValueError(f"results:{line}: off-roster group-slot {group!r}, {slot!r}")
-        if outcome not in OUTCOMES:
-            raise ValueError(f"results:{line}: unsupported outcome {outcome!r}; use declared binary statuses")
+    for line, group, slot, outcome in result_rows(groups, results):
         slots = groups[group][1]
         if slots[slot] != "absent":
             raise ValueError(f"results:{line}: duplicate group-slot {group!r}, {slot!r}")
         slots[slot] = outcome
     return groups
+
+
+def result_rows(groups, results):
+    """Validate result row shape, roster membership and explicit statuses.
+
+    Callers detect duplicates while assigning outcomes; absent is never an
+    explicit result row.
+    """
+    for line, (group, slot, outcome) in records(
+            results, ("group_id", "slot_id", "outcome"), require_trimmed=True):
+        if group not in groups or slot not in groups[group][1]:
+            raise ValueError(f"results:{line}: off-roster group-slot {group!r}, {slot!r}")
+        if outcome not in OUTCOMES:
+            raise ValueError(f"results:{line}: unsupported outcome {outcome!r}; use declared binary statuses")
+        yield line, group, slot, outcome
 
 
 def _bounds(pair):
