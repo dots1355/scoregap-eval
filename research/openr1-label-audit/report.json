@@ -1,0 +1,366 @@
+{
+  "card_reconciliation": {
+    "common_complete_groups": {
+      "card": 376956,
+      "computed": 376956,
+      "computed_minus_card": 0
+    },
+    "common_complete_slots": {
+      "card": 944106,
+      "computed": 944106,
+      "computed_minus_card": 0
+    },
+    "common_known_slots": {
+      "card": 944106,
+      "computed": 944106,
+      "computed_minus_card": 0
+    },
+    "declared_retained_slots": {
+      "card": 1209403,
+      "computed": 1209403,
+      "computed_minus_card": 0
+    },
+    "groups": {
+      "card": 516499,
+      "computed": 516499,
+      "computed_minus_card": 0
+    },
+    "heads": {
+      "llama_verification": {
+        "all_known_any_pass_groups": {
+          "card": 308391,
+          "computed": 413739,
+          "computed_minus_card": 105348
+        },
+        "all_known_pass": {
+          "card": 602766,
+          "computed": 764443,
+          "computed_minus_card": 161677
+        },
+        "any_known_groups": {
+          "card": 376956,
+          "computed": 516499,
+          "computed_minus_card": 139543
+        },
+        "common_complete_any_pass_groups": {
+          "card": 308391,
+          "computed": 308391,
+          "computed_minus_card": 0
+        },
+        "common_complete_pass": {
+          "card": 602766,
+          "computed": 602766,
+          "computed_minus_card": 0
+        },
+        "common_known_pass": {
+          "card": 602766,
+          "computed": 602766,
+          "computed_minus_card": 0
+        },
+        "complete_groups": {
+          "card": 376956,
+          "computed": 516499,
+          "computed_minus_card": 139543
+        },
+        "known_slots": {
+          "card": 944106,
+          "computed": 1209403,
+          "computed_minus_card": 265297
+        }
+      },
+      "math_verify_answer": {
+        "all_known_any_pass_groups": {
+          "card": 238951,
+          "computed": 238951,
+          "computed_minus_card": 0
+        },
+        "all_known_pass": {
+          "card": 613535,
+          "computed": 613535,
+          "computed_minus_card": 0
+        },
+        "any_known_groups": {
+          "card": 376956,
+          "computed": 376956,
+          "computed_minus_card": 0
+        },
+        "common_complete_any_pass_groups": {
+          "card": 238951,
+          "computed": 238951,
+          "computed_minus_card": 0
+        },
+        "common_complete_pass": {
+          "card": 613535,
+          "computed": 613535,
+          "computed_minus_card": 0
+        },
+        "common_known_pass": {
+          "card": 613535,
+          "computed": 613535,
+          "computed_minus_card": 0
+        },
+        "complete_groups": {
+          "card": 376956,
+          "computed": 376956,
+          "computed_minus_card": 0
+        },
+        "known_slots": {
+          "card": 944106,
+          "computed": 944106,
+          "computed_minus_card": 0
+        }
+      },
+      "math_verify_reparsed_answer": {
+        "all_known_any_pass_groups": {
+          "card": 266654,
+          "computed": 266654,
+          "computed_minus_card": 0
+        },
+        "all_known_pass": {
+          "card": 679358,
+          "computed": 679358,
+          "computed_minus_card": 0
+        },
+        "any_known_groups": {
+          "card": 376956,
+          "computed": 376956,
+          "computed_minus_card": 0
+        },
+        "common_complete_any_pass_groups": {
+          "card": 266654,
+          "computed": 266654,
+          "computed_minus_card": 0
+        },
+        "common_complete_pass": {
+          "card": 679358,
+          "computed": 679358,
+          "computed_minus_card": 0
+        },
+        "common_known_pass": {
+          "card": 679358,
+          "computed": 679358,
+          "computed_minus_card": 0
+        },
+        "complete_groups": {
+          "card": 376956,
+          "computed": 376956,
+          "computed_minus_card": 0
+        },
+        "known_slots": {
+          "card": 944106,
+          "computed": 944106,
+          "computed_minus_card": 0
+        }
+      }
+    },
+    "interpretation": "Candidate denominator definitions compared separately; exact numerical match alone does not prove the card's procedure."
+  },
+  "caveat": "published label arrays paired by row and index; not original attempts, human correctness, consumed training rewards, or learning effects",
+  "common_complete_groups": 376956,
+  "common_complete_slots": 944106,
+  "common_known_slots_not_necessarily_complete_groups": 944106,
+  "declared_retained_slots": 1209403,
+  "groups": 516499,
+  "heads": {
+    "llama_verification": {
+      "common_complete": {
+        "any_pass_groups": 308391,
+        "mixed_groups": 157425,
+        "pass": 602766
+      },
+      "full_roster": {
+        "any_known_groups": 516499,
+        "any_known_pass_groups": 413739,
+        "complete_groups": 516499,
+        "fail": 444960,
+        "pass": 764443,
+        "unconstrained_mixed_group_bounds": [
+          197537,
+          197537
+        ],
+        "unknown": 0
+      }
+    },
+    "math_verify_answer": {
+      "common_complete": {
+        "any_pass_groups": 238951,
+        "mixed_groups": 23885,
+        "pass": 613535
+      },
+      "full_roster": {
+        "any_known_groups": 376956,
+        "any_known_pass_groups": 238951,
+        "complete_groups": 376956,
+        "fail": 330571,
+        "pass": 613535,
+        "unconstrained_mixed_group_bounds": [
+          23885,
+          149639
+        ],
+        "unknown": 265297
+      }
+    },
+    "math_verify_reparsed_answer": {
+      "common_complete": {
+        "any_pass_groups": 266654,
+        "mixed_groups": 17317,
+        "pass": 679358
+      },
+      "full_roster": {
+        "any_known_groups": 376956,
+        "any_known_pass_groups": 266654,
+        "complete_groups": 376956,
+        "fail": 264748,
+        "pass": 679358,
+        "unconstrained_mixed_group_bounds": [
+          17317,
+          143071
+        ],
+        "unknown": 265297
+      }
+    }
+  },
+  "missing_shards": [],
+  "pairs_common_complete": {
+    "math_verify_answer__llama_verification": {
+      "between_group_cancelled_discordant_slots": 314528,
+      "discordant_slots": 332853,
+      "equal_pass_count_disagreement_groups": 2930,
+      "mixed_group_table": {
+        "both_mixed": 14692,
+        "neither_mixed": 210338,
+        "only_first_mixed": 9193,
+        "only_second_mixed": 142733
+      },
+      "pooled_cancelled_discordant_slots": 322084,
+      "signed_pass_count_net_first_minus_second": 10769,
+      "slot_table": {
+        "both_pass": 441724,
+        "neither_pass": 169529,
+        "only_first_pass": 171811,
+        "only_second_pass": 161042
+      },
+      "within_group_cancelled_discordant_slots": 7556
+    },
+    "math_verify_answer__math_verify_reparsed_answer": {
+      "between_group_cancelled_discordant_slots": 111402,
+      "discordant_slots": 178975,
+      "equal_pass_count_disagreement_groups": 626,
+      "mixed_group_table": {
+        "both_mixed": 13849,
+        "neither_mixed": 349603,
+        "only_first_mixed": 10036,
+        "only_second_mixed": 3468
+      },
+      "pooled_cancelled_discordant_slots": 113152,
+      "signed_pass_count_net_first_minus_second": -65823,
+      "slot_table": {
+        "both_pass": 556959,
+        "neither_pass": 208172,
+        "only_first_pass": 56576,
+        "only_second_pass": 122399
+      },
+      "within_group_cancelled_discordant_slots": 1750
+    },
+    "math_verify_reparsed_answer__llama_verification": {
+      "between_group_cancelled_discordant_slots": 234546,
+      "discordant_slots": 315652,
+      "equal_pass_count_disagreement_groups": 1545,
+      "mixed_group_table": {
+        "both_mixed": 11725,
+        "neither_mixed": 213939,
+        "only_first_mixed": 5592,
+        "only_second_mixed": 145700
+      },
+      "pooled_cancelled_discordant_slots": 239060,
+      "signed_pass_count_net_first_minus_second": 76592,
+      "slot_table": {
+        "both_pass": 483236,
+        "neither_pass": 145218,
+        "only_first_pass": 196122,
+        "only_second_pass": 119530
+      },
+      "within_group_cancelled_discordant_slots": 4514
+    }
+  },
+  "pairs_retained_roster_disagreement_bounds": {
+    "math_verify_answer__llama_verification": {
+      "assumption": "unknown binary labels may be completed independently; not bounds on correctness",
+      "mixed_group_disagreement": [
+        151926,
+        277680
+      ],
+      "slot_disagreement": [
+        332853,
+        598150
+      ]
+    },
+    "math_verify_answer__math_verify_reparsed_answer": {
+      "assumption": "unknown binary labels may be completed independently; not bounds on correctness",
+      "mixed_group_disagreement": [
+        13504,
+        139258
+      ],
+      "slot_disagreement": [
+        178975,
+        444272
+      ]
+    },
+    "math_verify_reparsed_answer__llama_verification": {
+      "assumption": "unknown binary labels may be completed independently; not bounds on correctness",
+      "mixed_group_disagreement": [
+        151292,
+        277046
+      ],
+      "slot_disagreement": [
+        315652,
+        580949
+      ]
+    }
+  },
+  "schema_version": 1,
+  "scope": "all 39 published shards",
+  "source_repo": "open-r1/OpenR1-Math-Raw",
+  "source_revision": "8d393c2b3e26e522ba5a9f57ded43211a55e65c7",
+  "source_shards": [
+    "data/train-00000-of-00039.parquet",
+    "data/train-00001-of-00039.parquet",
+    "data/train-00002-of-00039.parquet",
+    "data/train-00003-of-00039.parquet",
+    "data/train-00004-of-00039.parquet",
+    "data/train-00005-of-00039.parquet",
+    "data/train-00006-of-00039.parquet",
+    "data/train-00007-of-00039.parquet",
+    "data/train-00008-of-00039.parquet",
+    "data/train-00009-of-00039.parquet",
+    "data/train-00010-of-00039.parquet",
+    "data/train-00011-of-00039.parquet",
+    "data/train-00012-of-00039.parquet",
+    "data/train-00013-of-00039.parquet",
+    "data/train-00014-of-00039.parquet",
+    "data/train-00015-of-00039.parquet",
+    "data/train-00016-of-00039.parquet",
+    "data/train-00017-of-00039.parquet",
+    "data/train-00018-of-00039.parquet",
+    "data/train-00019-of-00039.parquet",
+    "data/train-00020-of-00039.parquet",
+    "data/train-00021-of-00039.parquet",
+    "data/train-00022-of-00039.parquet",
+    "data/train-00023-of-00039.parquet",
+    "data/train-00024-of-00039.parquet",
+    "data/train-00025-of-00039.parquet",
+    "data/train-00026-of-00039.parquet",
+    "data/train-00027-of-00039.parquet",
+    "data/train-00028-of-00039.parquet",
+    "data/train-00029-of-00039.parquet",
+    "data/train-00030-of-00039.parquet",
+    "data/train-00031-of-00039.parquet",
+    "data/train-00032-of-00039.parquet",
+    "data/train-00033-of-00039.parquet",
+    "data/train-00034-of-00039.parquet",
+    "data/train-00035-of-00039.parquet",
+    "data/train-00036-of-00039.parquet",
+    "data/train-00037-of-00039.parquet",
+    "data/train-00038-of-00039.parquet"
+  ]
+}
