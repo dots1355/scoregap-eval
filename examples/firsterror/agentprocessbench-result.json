@@ -1,0 +1,107 @@
+{
+  "complete": {
+    "example_pair": {
+      "a": "DeepSeek-V3.2",
+      "b": "Llama-3.1-8B-Instruct",
+      "loose": {
+        "max": -152,
+        "min": -152
+      },
+      "observed_full_delta": -152,
+      "shared": {
+        "max": -152,
+        "min": -152
+      }
+    },
+    "pair_records_sha256": "babdf81d1209d5061d7d5f6a891887a0a0f5bee3502a69fb1e26dd605eaf2a35",
+    "summary": {
+      "joint_strict_lead_pairs": 189,
+      "joint_width_sum": 0,
+      "loose_strict_lead_pairs": 189,
+      "loose_width_sum": 0,
+      "narrower_pairs": 0,
+      "pairs": 190,
+      "tighter_trajectory_pair_cases": 0
+    }
+  },
+  "every_fourth_0": {
+    "example_pair": {
+      "a": "DeepSeek-V3.2",
+      "b": "Llama-3.1-8B-Instruct",
+      "loose": {
+        "max": 500,
+        "min": -639
+      },
+      "observed_full_delta": -152,
+      "shared": {
+        "max": 137,
+        "min": -276
+      }
+    },
+    "pair_records_sha256": "c2e8aadc35e7faef8f5a2835b8634304fa3fb585c65168bef28e66a2c3c6f0dc",
+    "summary": {
+      "joint_strict_lead_pairs": 0,
+      "joint_width_sum": 68676,
+      "loose_strict_lead_pairs": 0,
+      "loose_width_sum": 225758,
+      "narrower_pairs": 190,
+      "pairs": 190,
+      "tighter_trajectory_pair_cases": 78541
+    }
+  },
+  "every_fourth_3": {
+    "example_pair": {
+      "a": "DeepSeek-V3.2",
+      "b": "Llama-3.1-8B-Instruct",
+      "loose": {
+        "max": 207,
+        "min": -432
+      },
+      "observed_full_delta": -152,
+      "shared": {
+        "max": -6,
+        "min": -219
+      }
+    },
+    "pair_records_sha256": "75da1df0ba11bf161f541c08ea55ada0113640091150769809aa5c942534a2c6",
+    "summary": {
+      "joint_strict_lead_pairs": 72,
+      "joint_width_sum": 37805,
+      "loose_strict_lead_pairs": 0,
+      "loose_width_sum": 121657,
+      "narrower_pairs": 190,
+      "pairs": 190,
+      "tighter_trajectory_pair_cases": 41926
+    }
+  },
+  "failure_strict_first_matches": {
+    "DeepSeek-V3.2": 552,
+    "DeepSeek-V3.2-Thinking": 596,
+    "GPT-5.2": 583,
+    "GPT-5.2-Chat": 611,
+    "GPT-5.2-Thinking (medium)": 575,
+    "Gemini-3-Flash-Preview": 550,
+    "Gemini-3-Flash-Preview-Thinking": 657,
+    "Kimi-K2.5": 568,
+    "Kimi-K2.5-Thinking": 624,
+    "Llama-3.1-8B-Instruct": 400,
+    "Llama-3.2-3B-Instruct": 345,
+    "Llama-3.3-70B-Instruct": 417,
+    "Qwen3-30B-A3B-Instruct-2507": 439,
+    "Qwen3-30B-A3B-Thinking-2507": 520,
+    "Qwen3-4B": 389,
+    "Qwen3-4B-Instruct-2507": 444,
+    "Qwen3-4B-Thinking": 441,
+    "Qwen3-4B-Thinking-2507": 444,
+    "Qwen3-8B": 404,
+    "Qwen3-8B-Thinking": 459
+  },
+  "mask": {
+    "full_steps": 8509,
+    "hidden_steps_offset_0": 2531,
+    "hidden_steps_offset_3": 1744,
+    "note": "synthetic diagnostic, not real missing annotation",
+    "rule": "hide indices i congruent to 0 or 3 modulo 4 in each ordered gold trajectory, separate policies"
+  },
+  "source_revision": "0a42606b178a8c69d40c5765dc05c342f921e578"
+}

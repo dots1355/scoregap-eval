@@ -1,0 +1,33 @@
+{
+  "label_protocol_id": "ternary-local-step-v1",
+  "roster_sha256": "ba1e60bf0a2744e8f95e65317c6e1edc3ef6657e9d6fb6844e3190e20b3b966b",
+  "schema": "scoregap.firsterror.labels.v1",
+  "source_id": "a-synthetic-v1",
+  "stage": "frozen-evaluation",
+  "trajectories": {
+    "t1": {
+      "status": "failed",
+      "steps": {}
+    },
+    "t2": {
+      "status": "observed",
+      "steps": {
+        "s1": -1
+      }
+    },
+    "t3": {
+      "status": "observed",
+      "steps": {
+        "s3": 1,
+        "s7": -1
+      }
+    },
+    "t4": {
+      "status": "observed",
+      "steps": {
+        "s1": 0,
+        "s3": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,318 @@
+{
+  "assumptions": {
+    "denominator": "one_per_planned_trajectory",
+    "failed_judgment_policy": "fixed_zero_credit",
+    "other_completions": "unconstrained_independent",
+    "reference_completion": "shared_between_judges",
+    "unknown_label_completions": [
+      -1,
+      0,
+      1
+    ]
+  },
+  "by_family": {
+    "research": {
+      "coverage": {
+        "a": {
+          "determined_first_error_trajectories": 1,
+          "failed_trajectories": 1,
+          "known_labels": 1,
+          "unknown_labels": 2
+        },
+        "b": {
+          "determined_first_error_trajectories": 2,
+          "failed_trajectories": 0,
+          "known_labels": 3,
+          "unknown_labels": 0
+        },
+        "reference": {
+          "determined_first_error_trajectories": 1,
+          "failed_trajectories": 0,
+          "known_labels": 2,
+          "unknown_labels": 1
+        }
+      },
+      "match_count_bounds": {
+        "a_matches": {
+          "max": 1,
+          "min": 0
+        },
+        "a_only_correct": {
+          "max": 0,
+          "min": 0
+        },
+        "accuracy_disagreements": {
+          "max": 1,
+          "min": 1
+        },
+        "b_matches": {
+          "max": 2,
+          "min": 1
+        },
+        "b_minus_a": {
+          "max": 1,
+          "min": 1
+        },
+        "b_only_correct": {
+          "max": 1,
+          "min": 1
+        },
+        "both_correct": {
+          "max": 1,
+          "min": 0
+        },
+        "neither_correct": {
+          "max": 1,
+          "min": 0
+        }
+      },
+      "reference_status": {
+        "absent": 0,
+        "observed": 1,
+        "unresolved": 1
+      },
+      "separate_marginal_b_minus_a_outer_bound": {
+        "max": 2,
+        "min": 0
+      },
+      "shared_reference_strictly_tighter_trajectories": 1,
+      "status_pairs": {
+        "absent": {
+          "absent": 0,
+          "failed": 0,
+          "observed": 0,
+          "unresolved": 0
+        },
+        "failed": {
+          "absent": 0,
+          "failed": 0,
+          "observed": 1,
+          "unresolved": 0
+        },
+        "observed": {
+          "absent": 0,
+          "failed": 0,
+          "observed": 1,
+          "unresolved": 0
+        },
+        "unresolved": {
+          "absent": 0,
+          "failed": 0,
+          "observed": 0,
+          "unresolved": 0
+        }
+      },
+      "steps": 3,
+      "trajectories": 2
+    },
+    "tools": {
+      "coverage": {
+        "a": {
+          "determined_first_error_trajectories": 2,
+          "failed_trajectories": 0,
+          "known_labels": 4,
+          "unknown_labels": 0
+        },
+        "b": {
+          "determined_first_error_trajectories": 0,
+          "failed_trajectories": 0,
+          "known_labels": 1,
+          "unknown_labels": 3
+        },
+        "reference": {
+          "determined_first_error_trajectories": 1,
+          "failed_trajectories": 0,
+          "known_labels": 2,
+          "unknown_labels": 2
+        }
+      },
+      "match_count_bounds": {
+        "a_matches": {
+          "max": 2,
+          "min": 1
+        },
+        "a_only_correct": {
+          "max": 2,
+          "min": 0
+        },
+        "accuracy_disagreements": {
+          "max": 2,
+          "min": 0
+        },
+        "b_matches": {
+          "max": 2,
+          "min": 0
+        },
+        "b_minus_a": {
+          "max": 1,
+          "min": -2
+        },
+        "b_only_correct": {
+          "max": 1,
+          "min": 0
+        },
+        "both_correct": {
+          "max": 2,
+          "min": 0
+        },
+        "neither_correct": {
+          "max": 1,
+          "min": 0
+        }
+      },
+      "reference_status": {
+        "absent": 1,
+        "observed": 1,
+        "unresolved": 0
+      },
+      "separate_marginal_b_minus_a_outer_bound": {
+        "max": 1,
+        "min": -2
+      },
+      "shared_reference_strictly_tighter_trajectories": 0,
+      "status_pairs": {
+        "absent": {
+          "absent": 0,
+          "failed": 0,
+          "observed": 0,
+          "unresolved": 0
+        },
+        "failed": {
+          "absent": 0,
+          "failed": 0,
+          "observed": 0,
+          "unresolved": 0
+        },
+        "observed": {
+          "absent": 1,
+          "failed": 0,
+          "observed": 1,
+          "unresolved": 0
+        },
+        "unresolved": {
+          "absent": 0,
+          "failed": 0,
+          "observed": 0,
+          "unresolved": 0
+        }
+      },
+      "steps": 4,
+      "trajectories": 2
+    }
+  },
+  "context": {
+    "label_protocol_id": "ternary-local-step-v1",
+    "roster_id": "synthetic-demo-v1",
+    "roster_sha256": "ba1e60bf0a2744e8f95e65317c6e1edc3ef6657e9d6fb6844e3190e20b3b966b",
+    "stage": "frozen-evaluation"
+  },
+  "overall": {
+    "coverage": {
+      "a": {
+        "determined_first_error_trajectories": 3,
+        "failed_trajectories": 1,
+        "known_labels": 5,
+        "unknown_labels": 2
+      },
+      "b": {
+        "determined_first_error_trajectories": 2,
+        "failed_trajectories": 0,
+        "known_labels": 4,
+        "unknown_labels": 3
+      },
+      "reference": {
+        "determined_first_error_trajectories": 2,
+        "failed_trajectories": 0,
+        "known_labels": 4,
+        "unknown_labels": 3
+      }
+    },
+    "match_count_bounds": {
+      "a_matches": {
+        "max": 3,
+        "min": 1
+      },
+      "a_only_correct": {
+        "max": 2,
+        "min": 0
+      },
+      "accuracy_disagreements": {
+        "max": 3,
+        "min": 1
+      },
+      "b_matches": {
+        "max": 4,
+        "min": 1
+      },
+      "b_minus_a": {
+        "max": 2,
+        "min": -1
+      },
+      "b_only_correct": {
+        "max": 2,
+        "min": 1
+      },
+      "both_correct": {
+        "max": 3,
+        "min": 0
+      },
+      "neither_correct": {
+        "max": 2,
+        "min": 0
+      }
+    },
+    "reference_status": {
+      "absent": 1,
+      "observed": 2,
+      "unresolved": 1
+    },
+    "separate_marginal_b_minus_a_outer_bound": {
+      "max": 3,
+      "min": -2
+    },
+    "shared_reference_strictly_tighter_trajectories": 1,
+    "status_pairs": {
+      "absent": {
+        "absent": 0,
+        "failed": 0,
+        "observed": 0,
+        "unresolved": 0
+      },
+      "failed": {
+        "absent": 0,
+        "failed": 0,
+        "observed": 1,
+        "unresolved": 0
+      },
+      "observed": {
+        "absent": 1,
+        "failed": 0,
+        "observed": 2,
+        "unresolved": 0
+      },
+      "unresolved": {
+        "absent": 0,
+        "failed": 0,
+        "observed": 0,
+        "unresolved": 0
+      }
+    },
+    "steps": 7,
+    "trajectories": 4
+  },
+  "schema": "scoregap.firsterror.report.v1",
+  "sources": {
+    "a": {
+      "sha256": "06831b43748a72e24d7a6ed8ab724810cc0167876834ddc7deeba84040e5e055",
+      "source_id": "a-synthetic-v1"
+    },
+    "b": {
+      "sha256": "ecca37872f2e604b709615afd56de95f71a7b298e81600e1a558b165d6c20232",
+      "source_id": "b-synthetic-v1"
+    },
+    "reference": {
+      "sha256": "0425dad4aead2c3638a2562e944d983b38fe21bf50fd5a0541a0a09e14010a33",
+      "source_id": "reference-synthetic-v1"
+    }
+  }
+}

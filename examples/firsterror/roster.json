@@ -1,0 +1,39 @@
+{
+  "label_protocol_id": "ternary-local-step-v1",
+  "roster_id": "synthetic-demo-v1",
+  "schema": "scoregap.firsterror.roster.v1",
+  "stage": "frozen-evaluation",
+  "trajectories": [
+    {
+      "family": "research",
+      "id": "t1",
+      "steps": [
+        "s2",
+        "s4"
+      ]
+    },
+    {
+      "family": "research",
+      "id": "t2",
+      "steps": [
+        "s1"
+      ]
+    },
+    {
+      "family": "tools",
+      "id": "t3",
+      "steps": [
+        "s3",
+        "s7"
+      ]
+    },
+    {
+      "family": "tools",
+      "id": "t4",
+      "steps": [
+        "s1",
+        "s3"
+      ]
+    }
+  ]
+}
