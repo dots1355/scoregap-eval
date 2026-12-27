@@ -204,3 +204,81 @@ and run `python -m examples.paired.verify_openr1 PROJECTION_DIRECTORY` from
 the repository root. This optional offline check verifies the 39 pinned
 projection hashes and compares aggregate counters for all three scorer pairs.
 It rejects altered projection bytes and does not export row-level data.
+
+## First-error localization under partial annotation (v0.6)
+
+First-error accuracy is a trajectory-level metric, not step accuracy. A judge
+that returned no labels must not silently become a prediction of “no error”.
+And when two judges share a partially annotated reference, subtracting their
+separate accuracy intervals can be unnecessarily loose.
+
+```sh
+python -m scoregap.firsterror examples/firsterror/{roster,reference,a,b}.json --by-family
+```
+
+The command reads four JSON files, is offline, uses the Python standard library,
+and reports integer count bounds (divide by the planned trajectory count for
+accuracy or accuracy gaps). It does not emit raw step IDs. See the
+[example files](examples/firsterror/) for complete input and output.
+
+**Contract.** The roster must be declared independently of all observed labels.
+Its `schema` is `scoregap.firsterror.roster.v1`, with a nonempty `roster_id`,
+`label_protocol_id`, `stage`, and a `trajectories` array; each row has unique
+`id`, `family`, and a nonempty, ordered list of unique `steps`. Step IDs are
+strings local to their trajectory; order is declared by the roster, not
+inferred from ID spelling or from prediction file order.
+
+Each labels file has schema `scoregap.firsterror.labels.v1`, the SHA-256 of
+the exact roster bytes, matching protocol and stage, its own distinct
+`source_id`, and a `trajectories` map keyed by trajectory ID. A trajectory has
+`status` and a `steps` map (step ID → integer `-1`, `0`, `1`, or JSON
+`null`). Missing step IDs are unknown, not neutral. Statuses:
+
+- `observed`: label evidence, which may be incomplete.
+- `unresolved`: no known labels; permitted completions remain unknown.
+- `failed`: a judge's explicitly failed output, assigned zero credit on the
+  whole planned denominator. Any supplied labels are counted for raw coverage
+  only, not for accuracy. Never use this status for the reference.
+- An omitted trajectory is separately recorded as `absent`; it has no known
+  labels and is NOT automatically a failure.
+
+Select these statuses according to the scoring contract, not as a guess about
+the missing data. Duplicate JSON keys, duplicate roster identities, off-roster
+IDs, mismatched context, invalid labels, and unknown fields are rejected
+(exit 2; no report). Hashes bind declared inputs, not the authenticity of their
+contents or the correctness of a reference.
+
+**Rule.** The earliest negative step in a complete sequence is its first
+error; if there is none, “no error” is a real localization outcome. Under free
+unknown completions, the feasible first-error positions are the unknown
+positions before the first known negative plus that known negative; if there
+is no known negative, the feasible positions are all unknown positions plus
+“no error”. A missing label after a known first error cannot shift it earlier.
+
+For each feasible reference first-error position, the tool determines whether
+each judge is guaranteed correct, possibly correct, or cannot be correct, then
+enumerates the at most four paired match outcomes under that *same* reference
+position. A declared failed judge is always incorrect. Taking extrema across
+positions and summing the per-trajectory extrema gives sharp endpoints for
+each reported count, including B minus A, if all otherwise-unknown labels
+complete independently (except for the one shared reference per trajectory).
+Endpoints for different measures may require different completions; they are
+not simultaneous or confidence intervals. A fixed zero gap does not imply
+good absolute accuracy. If judges have identical known first-error positions
+and the reference is unknown, either both match or neither does; their
+individual accuracy can vary while their paired difference remains zero.
+
+The synthetic example has four trajectories. Separate marginal accuracy bounds
+give B−A in [-2, 3] matches; the shared reference tightens that to [-1, 2].
+The output retains coverage, failure and absence separately, and optional
+per-family counts. This is a diagnostic on the declared roster and local
+label protocol, not an error-propagation rule, judgment of actual model quality,
+or prediction of training impact.
+
+The [archival case study](examples/firsterror/README.md) uses all 190 pairs of
+archived AgentProcessBench judge runs. Under a **synthetic** mask hiding
+1,744 of 8,509 reference step labels, the shared-reference rule certifies
+72 strict pairwise leads; subtraction of separate marginal intervals
+certifies none. The archived predictions are fixed, and failed outputs
+receive zero credit under the stated diagnostic policy. The source
+manifest, exact replay verifier, and aggregate receipt are included.
