@@ -1,0 +1,2393 @@
+{
+  "commit": "423217d9fda91e0c2d67e4a43bf62f96f6d104f1",
+  "context_A": "H100_Modal",
+  "context_B": "H100_PCIe_LambdaLabs",
+  "opposite_range_witnesses": {
+    "1": [
+      {
+        "level": "level1",
+        "mean_labels": [
+          1,
+          0
+        ],
+        "range_labels": [
+          [
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "task": "41_Max_Pooling_1D.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "4.29",
+            "mean": "2.85",
+            "min": "2.8"
+          },
+          "H100_Modal/eager": {
+            "max": "12.4",
+            "mean": "10.7",
+            "min": "10.6"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "14.0",
+            "mean": "14.0",
+            "min": "14.0"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "14.0",
+            "mean": "14.0",
+            "min": "14.0"
+          }
+        }
+      },
+      {
+        "level": "level1",
+        "mean_labels": [
+          0,
+          1
+        ],
+        "range_labels": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "task": "51_Argmax_over_a_dimension.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "3.47",
+            "mean": "3.33",
+            "min": "3.32"
+          },
+          "H100_Modal/eager": {
+            "max": "3.15",
+            "mean": "3.14",
+            "min": "3.13"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "4.63",
+            "mean": "4.59",
+            "min": "4.58"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "4.76",
+            "mean": "4.74",
+            "min": "4.71"
+          }
+        }
+      },
+      {
+        "level": "level1",
+        "mean_labels": [
+          0,
+          1
+        ],
+        "range_labels": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "task": "52_Argmin_over_a_dimension.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "6.84",
+            "mean": "3.37",
+            "min": "3.32"
+          },
+          "H100_Modal/eager": {
+            "max": "3.27",
+            "mean": "3.24",
+            "min": "3.23"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "4.61",
+            "mean": "4.59",
+            "min": "4.58"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "4.76",
+            "mean": "4.74",
+            "min": "4.7"
+          }
+        }
+      },
+      {
+        "level": "level2",
+        "mean_labels": [
+          0,
+          1
+        ],
+        "range_labels": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "task": "17_Conv2d_InstanceNorm_Divide.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "5.77",
+            "mean": "5.18",
+            "min": "5.13"
+          },
+          "H100_Modal/eager": {
+            "max": "4.96",
+            "mean": "4.94",
+            "min": "4.91"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "4.08",
+            "mean": "4.04",
+            "min": "4.01"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "7.49",
+            "mean": "7.45",
+            "min": "7.38"
+          }
+        }
+      },
+      {
+        "level": "level2",
+        "mean_labels": [
+          0,
+          1
+        ],
+        "range_labels": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "task": "23_Conv3d_GroupNorm_Mean.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "2.7",
+            "mean": "2.65",
+            "min": "2.64"
+          },
+          "H100_Modal/eager": {
+            "max": "1.27",
+            "mean": "1.27",
+            "min": "1.27"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "1.71",
+            "mean": "1.66",
+            "min": "1.65"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "2.24",
+            "mean": "2.23",
+            "min": "2.23"
+          }
+        }
+      },
+      {
+        "level": "level2",
+        "mean_labels": [
+          1,
+          0
+        ],
+        "range_labels": [
+          [
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "task": "78_ConvTranspose3d_Max_Max_Sum.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "47.1",
+            "mean": "47.0",
+            "min": "46.9"
+          },
+          "H100_Modal/eager": {
+            "max": "47.5",
+            "mean": "47.4",
+            "min": "47.3"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "6.6",
+            "mean": "6.57",
+            "min": "6.53"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "5.59",
+            "mean": "5.47",
+            "min": "5.37"
+          }
+        }
+      },
+      {
+        "level": "level2",
+        "mean_labels": [
+          0,
+          1
+        ],
+        "range_labels": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "task": "83_Conv3d_GroupNorm_Min_Clamp_Dropout.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "6.55",
+            "mean": "6.43",
+            "min": "6.41"
+          },
+          "H100_Modal/eager": {
+            "max": "3.73",
+            "mean": "3.68",
+            "min": "3.68"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "4.22",
+            "mean": "4.19",
+            "min": "4.16"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "6.42",
+            "mean": "6.39",
+            "min": "6.38"
+          }
+        }
+      },
+      {
+        "level": "level3",
+        "mean_labels": [
+          0,
+          1
+        ],
+        "range_labels": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "task": "45_UNetSoftmax.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "5.17",
+            "mean": "5.1",
+            "min": "5.06"
+          },
+          "H100_Modal/eager": {
+            "max": "5.06",
+            "mean": "5.04",
+            "min": "5.01"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "6.76",
+            "mean": "6.56",
+            "min": "6.49"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "7.18",
+            "mean": "7.13",
+            "min": "7.08"
+          }
+        }
+      }
+    ],
+    "1.1": [
+      {
+        "level": "level1",
+        "mean_labels": [
+          1,
+          0
+        ],
+        "range_labels": [
+          [
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "task": "41_Max_Pooling_1D.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "4.29",
+            "mean": "2.85",
+            "min": "2.8"
+          },
+          "H100_Modal/eager": {
+            "max": "12.4",
+            "mean": "10.7",
+            "min": "10.6"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "14.0",
+            "mean": "14.0",
+            "min": "14.0"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "14.0",
+            "mean": "14.0",
+            "min": "14.0"
+          }
+        }
+      },
+      {
+        "level": "level2",
+        "mean_labels": [
+          0,
+          1
+        ],
+        "range_labels": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "task": "17_Conv2d_InstanceNorm_Divide.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "5.77",
+            "mean": "5.18",
+            "min": "5.13"
+          },
+          "H100_Modal/eager": {
+            "max": "4.96",
+            "mean": "4.94",
+            "min": "4.91"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "4.08",
+            "mean": "4.04",
+            "min": "4.01"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "7.49",
+            "mean": "7.45",
+            "min": "7.38"
+          }
+        }
+      },
+      {
+        "level": "level2",
+        "mean_labels": [
+          0,
+          1
+        ],
+        "range_labels": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "task": "23_Conv3d_GroupNorm_Mean.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "2.7",
+            "mean": "2.65",
+            "min": "2.64"
+          },
+          "H100_Modal/eager": {
+            "max": "1.27",
+            "mean": "1.27",
+            "min": "1.27"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "1.71",
+            "mean": "1.66",
+            "min": "1.65"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "2.24",
+            "mean": "2.23",
+            "min": "2.23"
+          }
+        }
+      },
+      {
+        "level": "level2",
+        "mean_labels": [
+          1,
+          0
+        ],
+        "range_labels": [
+          [
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "task": "6_Conv3d_Softmax_MaxPool_MaxPool.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "0.768",
+            "mean": "0.621",
+            "min": "0.617"
+          },
+          "H100_Modal/eager": {
+            "max": "0.993",
+            "mean": "0.864",
+            "min": "0.86"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "1.52",
+            "mean": "1.43",
+            "min": "1.42"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "1.47",
+            "mean": "1.45",
+            "min": "1.45"
+          }
+        }
+      },
+      {
+        "level": "level2",
+        "mean_labels": [
+          0,
+          1
+        ],
+        "range_labels": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "task": "83_Conv3d_GroupNorm_Min_Clamp_Dropout.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "6.55",
+            "mean": "6.43",
+            "min": "6.41"
+          },
+          "H100_Modal/eager": {
+            "max": "3.73",
+            "mean": "3.68",
+            "min": "3.68"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "4.22",
+            "mean": "4.19",
+            "min": "4.16"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "6.42",
+            "mean": "6.39",
+            "min": "6.38"
+          }
+        }
+      },
+      {
+        "level": "level2",
+        "mean_labels": [
+          1,
+          0
+        ],
+        "range_labels": [
+          [
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "task": "96_ConvTranspose3d_Multiply_Max_GlobalAvgPool_Clamp.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "4.71",
+            "mean": "4.6",
+            "min": "4.57"
+          },
+          "H100_Modal/eager": {
+            "max": "5.4",
+            "mean": "5.35",
+            "min": "5.33"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "7.6",
+            "mean": "7.38",
+            "min": "7.32"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "7.58",
+            "mean": "7.43",
+            "min": "7.28"
+          }
+        }
+      },
+      {
+        "level": "level3",
+        "mean_labels": [
+          1,
+          0
+        ],
+        "range_labels": [
+          [
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "task": "25_ShuffleNetUnit.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "6.86",
+            "mean": "6.72",
+            "min": "6.7"
+          },
+          "H100_Modal/eager": {
+            "max": "8.22",
+            "mean": "8.17",
+            "min": "8.14"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "15.0",
+            "mean": "14.7",
+            "min": "14.5"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "15.0",
+            "mean": "14.6",
+            "min": "14.4"
+          }
+        }
+      },
+      {
+        "level": "level3",
+        "mean_labels": [
+          0,
+          1
+        ],
+        "range_labels": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "task": "26_ShuffleNet.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "9.07",
+            "mean": "8.34",
+            "min": "8.25"
+          },
+          "H100_Modal/eager": {
+            "max": "8.52",
+            "mean": "8.23",
+            "min": "8.14"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "13.7",
+            "mean": "13.5",
+            "min": "13.3"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "34.5",
+            "mean": "34.4",
+            "min": "34.3"
+          }
+        }
+      }
+    ],
+    "1.5": [
+      {
+        "level": "level1",
+        "mean_labels": [
+          1,
+          0
+        ],
+        "range_labels": [
+          [
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "task": "41_Max_Pooling_1D.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "4.29",
+            "mean": "2.85",
+            "min": "2.8"
+          },
+          "H100_Modal/eager": {
+            "max": "12.4",
+            "mean": "10.7",
+            "min": "10.6"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "14.0",
+            "mean": "14.0",
+            "min": "14.0"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "14.0",
+            "mean": "14.0",
+            "min": "14.0"
+          }
+        }
+      },
+      {
+        "level": "level2",
+        "mean_labels": [
+          0,
+          1
+        ],
+        "range_labels": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "task": "17_Conv2d_InstanceNorm_Divide.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "5.77",
+            "mean": "5.18",
+            "min": "5.13"
+          },
+          "H100_Modal/eager": {
+            "max": "4.96",
+            "mean": "4.94",
+            "min": "4.91"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "4.08",
+            "mean": "4.04",
+            "min": "4.01"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "7.49",
+            "mean": "7.45",
+            "min": "7.38"
+          }
+        }
+      },
+      {
+        "level": "level2",
+        "mean_labels": [
+          0,
+          1
+        ],
+        "range_labels": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "task": "31_Conv2d_Min_Add_Multiply.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "4.19",
+            "mean": "3.54",
+            "min": "3.48"
+          },
+          "H100_Modal/eager": {
+            "max": "5.08",
+            "mean": "5.06",
+            "min": "5.03"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "3.12",
+            "mean": "3.08",
+            "min": "3.07"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "7.86",
+            "mean": "7.74",
+            "min": "7.69"
+          }
+        }
+      },
+      {
+        "level": "level2",
+        "mean_labels": [
+          0,
+          1
+        ],
+        "range_labels": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "task": "35_Conv2d_Subtract_HardSwish_MaxPool_Mish.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "4.43",
+            "mean": "4.32",
+            "min": "4.27"
+          },
+          "H100_Modal/eager": {
+            "max": "5.15",
+            "mean": "5.11",
+            "min": "5.09"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "4.39",
+            "mean": "4.35",
+            "min": "4.31"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "8.23",
+            "mean": "7.93",
+            "min": "7.85"
+          }
+        }
+      },
+      {
+        "level": "level2",
+        "mean_labels": [
+          0,
+          1
+        ],
+        "range_labels": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "task": "42_ConvTranspose2d_GlobalAvgPool_BiasAdd_LogSumExp_Sum_Multiply.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "5.76",
+            "mean": "5.54",
+            "min": "5.5"
+          },
+          "H100_Modal/eager": {
+            "max": "7.22",
+            "mean": "7.17",
+            "min": "7.14"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "5.4",
+            "mean": "5.28",
+            "min": "5.16"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "11.1",
+            "mean": "10.7",
+            "min": "10.6"
+          }
+        }
+      },
+      {
+        "level": "level2",
+        "mean_labels": [
+          0,
+          1
+        ],
+        "range_labels": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "task": "67_Conv2d_GELU_GlobalAvgPool.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "4.74",
+            "mean": "4.62",
+            "min": "4.59"
+          },
+          "H100_Modal/eager": {
+            "max": "6.57",
+            "mean": "6.48",
+            "min": "6.46"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "4.4",
+            "mean": "4.28",
+            "min": "3.91"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "9.83",
+            "mean": "9.47",
+            "min": "9.3"
+          }
+        }
+      },
+      {
+        "level": "level2",
+        "mean_labels": [
+          0,
+          1
+        ],
+        "range_labels": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "task": "71_Conv2d_Divide_LeakyReLU.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "2.14",
+            "mean": "1.56",
+            "min": "1.53"
+          },
+          "H100_Modal/eager": {
+            "max": "1.8",
+            "mean": "1.8",
+            "min": "1.79"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "1.32",
+            "mean": "1.3",
+            "min": "1.27"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "2.65",
+            "mean": "2.64",
+            "min": "2.63"
+          }
+        }
+      },
+      {
+        "level": "level2",
+        "mean_labels": [
+          0,
+          1
+        ],
+        "range_labels": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "task": "72_ConvTranspose3d_BatchNorm_AvgPool_AvgPool.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "9.18",
+            "mean": "8.82",
+            "min": "8.76"
+          },
+          "H100_Modal/eager": {
+            "max": "12.4",
+            "mean": "12.3",
+            "min": "12.2"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "7.19",
+            "mean": "6.94",
+            "min": "6.84"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "14.9",
+            "mean": "14.8",
+            "min": "14.7"
+          }
+        }
+      },
+      {
+        "level": "level2",
+        "mean_labels": [
+          0,
+          1
+        ],
+        "range_labels": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "task": "83_Conv3d_GroupNorm_Min_Clamp_Dropout.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "6.55",
+            "mean": "6.43",
+            "min": "6.41"
+          },
+          "H100_Modal/eager": {
+            "max": "3.73",
+            "mean": "3.68",
+            "min": "3.68"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "4.22",
+            "mean": "4.19",
+            "min": "4.16"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "6.42",
+            "mean": "6.39",
+            "min": "6.38"
+          }
+        }
+      },
+      {
+        "level": "level2",
+        "mean_labels": [
+          0,
+          1
+        ],
+        "range_labels": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "task": "87_Conv2d_Subtract_Subtract_Mish.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "10.3",
+            "mean": "6.98",
+            "min": "6.91"
+          },
+          "H100_Modal/eager": {
+            "max": "8.6",
+            "mean": "8.57",
+            "min": "8.55"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "5.44",
+            "mean": "5.38",
+            "min": "5.03"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "13.3",
+            "mean": "13.0",
+            "min": "12.7"
+          }
+        }
+      },
+      {
+        "level": "level2",
+        "mean_labels": [
+          0,
+          1
+        ],
+        "range_labels": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "task": "90_Conv3d_LeakyReLU_Sum_Clamp_GELU.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "11.2",
+            "mean": "10.0",
+            "min": "9.96"
+          },
+          "H100_Modal/eager": {
+            "max": "11.4",
+            "mean": "11.4",
+            "min": "11.4"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "9.18",
+            "mean": "8.63",
+            "min": "8.39"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "17.4",
+            "mean": "16.7",
+            "min": "16.4"
+          }
+        }
+      },
+      {
+        "level": "level2",
+        "mean_labels": [
+          0,
+          1
+        ],
+        "range_labels": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "task": "92_Conv2d_GroupNorm_Tanh_HardSwish_ResidualAdd_LogSumExp.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "3.58",
+            "mean": "3.44",
+            "min": "3.42"
+          },
+          "H100_Modal/eager": {
+            "max": "4.29",
+            "mean": "4.25",
+            "min": "4.24"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "1.82",
+            "mean": "1.74",
+            "min": "1.62"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "6.4",
+            "mean": "6.36",
+            "min": "6.36"
+          }
+        }
+      },
+      {
+        "level": "level3",
+        "mean_labels": [
+          1,
+          0
+        ],
+        "range_labels": [
+          [
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "task": "14_DenseNet121DenseBlock.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "4.73",
+            "mean": "4.62",
+            "min": "4.6"
+          },
+          "H100_Modal/eager": {
+            "max": "7.69",
+            "mean": "7.47",
+            "min": "7.44"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "8.15",
+            "mean": "7.84",
+            "min": "7.73"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "10.7",
+            "mean": "10.5",
+            "min": "10.4"
+          }
+        }
+      },
+      {
+        "level": "level3",
+        "mean_labels": [
+          1,
+          0
+        ],
+        "range_labels": [
+          [
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "task": "17_SqueezeNetFireModule.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "6.83",
+            "mean": "6.24",
+            "min": "6.2"
+          },
+          "H100_Modal/eager": {
+            "max": "13.4",
+            "mean": "13.3",
+            "min": "13.2"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "15.9",
+            "mean": "15.3",
+            "min": "14.9"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "20.6",
+            "mean": "20.2",
+            "min": "19.8"
+          }
+        }
+      },
+      {
+        "level": "level3",
+        "mean_labels": [
+          0,
+          1
+        ],
+        "range_labels": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "task": "26_ShuffleNet.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "9.07",
+            "mean": "8.34",
+            "min": "8.25"
+          },
+          "H100_Modal/eager": {
+            "max": "8.52",
+            "mean": "8.23",
+            "min": "8.14"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "13.7",
+            "mean": "13.5",
+            "min": "13.3"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "34.5",
+            "mean": "34.4",
+            "min": "34.3"
+          }
+        }
+      },
+      {
+        "level": "level3",
+        "mean_labels": [
+          1,
+          0
+        ],
+        "range_labels": [
+          [
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "task": "6_GoogleNetInceptionModule.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "5.64",
+            "mean": "5.16",
+            "min": "5.14"
+          },
+          "H100_Modal/eager": {
+            "max": "9.0",
+            "mean": "8.77",
+            "min": "8.75"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "11.1",
+            "mean": "10.7",
+            "min": "10.4"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "13.5",
+            "mean": "13.0",
+            "min": "12.3"
+          }
+        }
+      }
+    ],
+    "2": [
+      {
+        "level": "level1",
+        "mean_labels": [
+          1,
+          0
+        ],
+        "range_labels": [
+          [
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "task": "41_Max_Pooling_1D.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "4.29",
+            "mean": "2.85",
+            "min": "2.8"
+          },
+          "H100_Modal/eager": {
+            "max": "12.4",
+            "mean": "10.7",
+            "min": "10.6"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "14.0",
+            "mean": "14.0",
+            "min": "14.0"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "14.0",
+            "mean": "14.0",
+            "min": "14.0"
+          }
+        }
+      },
+      {
+        "level": "level1",
+        "mean_labels": [
+          1,
+          0
+        ],
+        "range_labels": [
+          [
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "task": "92_cumsum_exclusive.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "4.83",
+            "mean": "3.15",
+            "min": "3.11"
+          },
+          "H100_Modal/eager": {
+            "max": "14.5",
+            "mean": "12.9",
+            "min": "12.8"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "7.64",
+            "mean": "7.37",
+            "min": "7.31"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "12.8",
+            "mean": "12.8",
+            "min": "12.7"
+          }
+        }
+      },
+      {
+        "level": "level1",
+        "mean_labels": [
+          0,
+          1
+        ],
+        "range_labels": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "task": "95_CrossEntropyLoss.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "0.324",
+            "mean": "0.292",
+            "min": "0.287"
+          },
+          "H100_Modal/eager": {
+            "max": "0.481",
+            "mean": "0.477",
+            "min": "0.474"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "0.339",
+            "mean": "0.329",
+            "min": "0.326"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "1.68",
+            "mean": "1.67",
+            "min": "1.67"
+          }
+        }
+      },
+      {
+        "level": "level2",
+        "mean_labels": [
+          0,
+          1
+        ],
+        "range_labels": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "task": "31_Conv2d_Min_Add_Multiply.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "4.19",
+            "mean": "3.54",
+            "min": "3.48"
+          },
+          "H100_Modal/eager": {
+            "max": "5.08",
+            "mean": "5.06",
+            "min": "5.03"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "3.12",
+            "mean": "3.08",
+            "min": "3.07"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "7.86",
+            "mean": "7.74",
+            "min": "7.69"
+          }
+        }
+      },
+      {
+        "level": "level2",
+        "mean_labels": [
+          0,
+          1
+        ],
+        "range_labels": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "task": "32_Conv2d_Scaling_Min.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "4.85",
+            "mean": "4.73",
+            "min": "4.62"
+          },
+          "H100_Modal/eager": {
+            "max": "7.91",
+            "mean": "7.84",
+            "min": "7.8"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "5.08",
+            "mean": "5.01",
+            "min": "4.94"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "13.0",
+            "mean": "12.4",
+            "min": "12.0"
+          }
+        }
+      },
+      {
+        "level": "level2",
+        "mean_labels": [
+          0,
+          1
+        ],
+        "range_labels": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "task": "36_ConvTranspose2d_Min_Sum_GELU_Add.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "1.22",
+            "mean": "0.987",
+            "min": "0.974"
+          },
+          "H100_Modal/eager": {
+            "max": "1.47",
+            "mean": "1.46",
+            "min": "1.44"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "0.94",
+            "mean": "0.924",
+            "min": "0.917"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "2.23",
+            "mean": "2.22",
+            "min": "2.21"
+          }
+        }
+      },
+      {
+        "level": "level2",
+        "mean_labels": [
+          0,
+          1
+        ],
+        "range_labels": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "task": "44_ConvTranspose2d_Multiply_GlobalAvgPool_GlobalAvgPool_Mean.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "1.04",
+            "mean": "0.949",
+            "min": "0.939"
+          },
+          "H100_Modal/eager": {
+            "max": "1.76",
+            "mean": "1.74",
+            "min": "1.74"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "0.92",
+            "mean": "0.911",
+            "min": "0.904"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "2.76",
+            "mean": "2.75",
+            "min": "2.74"
+          }
+        }
+      },
+      {
+        "level": "level2",
+        "mean_labels": [
+          0,
+          1
+        ],
+        "range_labels": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "task": "58_ConvTranspose3d_LogSumExp_HardSwish_Subtract_Clamp.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "3.71",
+            "mean": "3.62",
+            "min": "3.59"
+          },
+          "H100_Modal/eager": {
+            "max": "7.04",
+            "mean": "6.84",
+            "min": "6.81"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "4.72",
+            "mean": "4.71",
+            "min": "4.69"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "9.99",
+            "mean": "9.78",
+            "min": "9.7"
+          }
+        }
+      },
+      {
+        "level": "level2",
+        "mean_labels": [
+          0,
+          1
+        ],
+        "range_labels": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "task": "67_Conv2d_GELU_GlobalAvgPool.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "4.74",
+            "mean": "4.62",
+            "min": "4.59"
+          },
+          "H100_Modal/eager": {
+            "max": "6.57",
+            "mean": "6.48",
+            "min": "6.46"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "4.4",
+            "mean": "4.28",
+            "min": "3.91"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "9.83",
+            "mean": "9.47",
+            "min": "9.3"
+          }
+        }
+      },
+      {
+        "level": "level2",
+        "mean_labels": [
+          0,
+          1
+        ],
+        "range_labels": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "task": "72_ConvTranspose3d_BatchNorm_AvgPool_AvgPool.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "9.18",
+            "mean": "8.82",
+            "min": "8.76"
+          },
+          "H100_Modal/eager": {
+            "max": "12.4",
+            "mean": "12.3",
+            "min": "12.2"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "7.19",
+            "mean": "6.94",
+            "min": "6.84"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "14.9",
+            "mean": "14.8",
+            "min": "14.7"
+          }
+        }
+      },
+      {
+        "level": "level2",
+        "mean_labels": [
+          0,
+          1
+        ],
+        "range_labels": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "task": "82_Conv2d_Tanh_Scaling_BiasAdd_Max.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "6.68",
+            "mean": "6.54",
+            "min": "6.52"
+          },
+          "H100_Modal/eager": {
+            "max": "9.82",
+            "mean": "9.79",
+            "min": "9.76"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "6.47",
+            "mean": "6.42",
+            "min": "6.17"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "15.0",
+            "mean": "14.7",
+            "min": "14.4"
+          }
+        }
+      },
+      {
+        "level": "level2",
+        "mean_labels": [
+          0,
+          1
+        ],
+        "range_labels": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "task": "87_Conv2d_Subtract_Subtract_Mish.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "10.3",
+            "mean": "6.98",
+            "min": "6.91"
+          },
+          "H100_Modal/eager": {
+            "max": "8.6",
+            "mean": "8.57",
+            "min": "8.55"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "5.44",
+            "mean": "5.38",
+            "min": "5.03"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "13.3",
+            "mean": "13.0",
+            "min": "12.7"
+          }
+        }
+      },
+      {
+        "level": "level2",
+        "mean_labels": [
+          0,
+          1
+        ],
+        "range_labels": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "task": "92_Conv2d_GroupNorm_Tanh_HardSwish_ResidualAdd_LogSumExp.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "3.58",
+            "mean": "3.44",
+            "min": "3.42"
+          },
+          "H100_Modal/eager": {
+            "max": "4.29",
+            "mean": "4.25",
+            "min": "4.24"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "1.82",
+            "mean": "1.74",
+            "min": "1.62"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "6.4",
+            "mean": "6.36",
+            "min": "6.36"
+          }
+        }
+      },
+      {
+        "level": "level3",
+        "mean_labels": [
+          1,
+          0
+        ],
+        "range_labels": [
+          [
+            1
+          ],
+          [
+            0
+          ]
+        ],
+        "task": "18_SqueezeNet.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "12.9",
+            "mean": "12.8",
+            "min": "12.8"
+          },
+          "H100_Modal/eager": {
+            "max": "28.2",
+            "mean": "28.0",
+            "min": "28.0"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "21.6",
+            "mean": "21.0",
+            "min": "20.4"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "40.0",
+            "mean": "39.0",
+            "min": "38.2"
+          }
+        }
+      },
+      {
+        "level": "level3",
+        "mean_labels": [
+          0,
+          1
+        ],
+        "range_labels": [
+          [
+            0
+          ],
+          [
+            1
+          ]
+        ],
+        "task": "26_ShuffleNet.py",
+        "timings": {
+          "H100_Modal/compile": {
+            "max": "9.07",
+            "mean": "8.34",
+            "min": "8.25"
+          },
+          "H100_Modal/eager": {
+            "max": "8.52",
+            "mean": "8.23",
+            "min": "8.14"
+          },
+          "H100_PCIe_LambdaLabs/compile": {
+            "max": "13.7",
+            "mean": "13.5",
+            "min": "13.3"
+          },
+          "H100_PCIe_LambdaLabs/eager": {
+            "max": "34.5",
+            "mean": "34.4",
+            "min": "34.3"
+          }
+        }
+      }
+    ]
+  },
+  "results": {
+    "1": {
+      "all": {
+        "cartesian_count_bounds": {
+          "B_minus_A": [
+            -93,
+            113
+          ],
+          "both_pass": [
+            91,
+            196
+          ],
+          "discordant": [
+            8,
+            147
+          ]
+        },
+        "mean_labels": {
+          "00": 70,
+          "01": 21,
+          "10": 29,
+          "11": 130
+        },
+        "n": 250,
+        "range_labels": {
+          "0/0": 12,
+          "0/01": 19,
+          "0/1": 6,
+          "01/0": 15,
+          "01/01": 67,
+          "01/1": 23,
+          "1/0": 2,
+          "1/01": 15,
+          "1/1": 91
+        }
+      },
+      "level1": {
+        "cartesian_count_bounds": {
+          "B_minus_A": [
+            -50,
+            57
+          ],
+          "both_pass": [
+            21,
+            68
+          ],
+          "discordant": [
+            3,
+            70
+          ]
+        },
+        "mean_labels": {
+          "00": 50,
+          "01": 7,
+          "10": 15,
+          "11": 28
+        },
+        "n": 100,
+        "range_labels": {
+          "0/0": 9,
+          "0/01": 10,
+          "0/1": 2,
+          "01/0": 10,
+          "01/01": 40,
+          "01/1": 6,
+          "1/0": 1,
+          "1/01": 1,
+          "1/1": 21
+        }
+      },
+      "level2": {
+        "cartesian_count_bounds": {
+          "B_minus_A": [
+            -28,
+            37
+          ],
+          "both_pass": [
+            51,
+            89
+          ],
+          "discordant": [
+            4,
+            49
+          ]
+        },
+        "mean_labels": {
+          "00": 9,
+          "01": 10,
+          "10": 7,
+          "11": 74
+        },
+        "n": 100,
+        "range_labels": {
+          "0/0": 0,
+          "0/01": 6,
+          "0/1": 3,
+          "01/0": 1,
+          "01/01": 20,
+          "01/1": 9,
+          "1/0": 1,
+          "1/01": 9,
+          "1/1": 51
+        }
+      },
+      "level3": {
+        "cartesian_count_bounds": {
+          "B_minus_A": [
+            -15,
+            19
+          ],
+          "both_pass": [
+            19,
+            39
+          ],
+          "discordant": [
+            1,
+            28
+          ]
+        },
+        "mean_labels": {
+          "00": 11,
+          "01": 4,
+          "10": 7,
+          "11": 28
+        },
+        "n": 50,
+        "range_labels": {
+          "0/0": 3,
+          "0/01": 3,
+          "0/1": 1,
+          "01/0": 4,
+          "01/01": 7,
+          "01/1": 8,
+          "1/0": 0,
+          "1/01": 5,
+          "1/1": 19
+        }
+      }
+    },
+    "1.1": {
+      "all": {
+        "cartesian_count_bounds": {
+          "B_minus_A": [
+            -53,
+            53
+          ],
+          "both_pass": [
+            81,
+            119
+          ],
+          "discordant": [
+            8,
+            98
+          ]
+        },
+        "mean_labels": {
+          "00": 126,
+          "01": 11,
+          "10": 13,
+          "11": 100
+        },
+        "n": 250,
+        "range_labels": {
+          "0/0": 71,
+          "0/01": 17,
+          "0/1": 4,
+          "01/0": 35,
+          "01/01": 16,
+          "01/1": 20,
+          "1/0": 4,
+          "1/01": 2,
+          "1/1": 81
+        }
+      },
+      "level1": {
+        "cartesian_count_bounds": {
+          "B_minus_A": [
+            -34,
+            10
+          ],
+          "both_pass": [
+            18,
+            29
+          ],
+          "discordant": [
+            1,
+            41
+          ]
+        },
+        "mean_labels": {
+          "00": 71,
+          "01": 4,
+          "10": 4,
+          "11": 21
+        },
+        "n": 100,
+        "range_labels": {
+          "0/0": 41,
+          "0/01": 0,
+          "0/1": 0,
+          "01/0": 29,
+          "01/01": 4,
+          "01/1": 7,
+          "1/0": 1,
+          "1/01": 0,
+          "1/1": 18
+        }
+      },
+      "level2": {
+        "cartesian_count_bounds": {
+          "B_minus_A": [
+            -4,
+            28
+          ],
+          "both_pass": [
+            46,
+            59
+          ],
+          "discordant": [
+            5,
+            33
+          ]
+        },
+        "mean_labels": {
+          "00": 35,
+          "01": 5,
+          "10": 6,
+          "11": 54
+        },
+        "n": 100,
+        "range_labels": {
+          "0/0": 21,
+          "0/01": 14,
+          "0/1": 3,
+          "01/0": 1,
+          "01/01": 4,
+          "01/1": 9,
+          "1/0": 2,
+          "1/01": 0,
+          "1/1": 46
+        }
+      },
+      "level3": {
+        "cartesian_count_bounds": {
+          "B_minus_A": [
+            -15,
+            15
+          ],
+          "both_pass": [
+            17,
+            31
+          ],
+          "discordant": [
+            2,
+            24
+          ]
+        },
+        "mean_labels": {
+          "00": 20,
+          "01": 2,
+          "10": 3,
+          "11": 25
+        },
+        "n": 50,
+        "range_labels": {
+          "0/0": 9,
+          "0/01": 3,
+          "0/1": 1,
+          "01/0": 5,
+          "01/01": 8,
+          "01/1": 4,
+          "1/0": 1,
+          "1/01": 2,
+          "1/1": 17
+        }
+      }
+    },
+    "1.5": {
+      "all": {
+        "cartesian_count_bounds": {
+          "B_minus_A": [
+            -20,
+            39
+          ],
+          "both_pass": [
+            39,
+            68
+          ],
+          "discordant": [
+            16,
+            69
+          ]
+        },
+        "mean_labels": {
+          "00": 167,
+          "01": 16,
+          "10": 6,
+          "11": 61
+        },
+        "n": 250,
+        "range_labels": {
+          "0/0": 142,
+          "0/01": 4,
+          "0/1": 12,
+          "01/0": 20,
+          "01/01": 6,
+          "01/1": 21,
+          "1/0": 4,
+          "1/01": 2,
+          "1/1": 39
+        }
+      },
+      "level1": {
+        "cartesian_count_bounds": {
+          "B_minus_A": [
+            -16,
+            5
+          ],
+          "both_pass": [
+            12,
+            17
+          ],
+          "discordant": [
+            1,
+            22
+          ]
+        },
+        "mean_labels": {
+          "00": 82,
+          "01": 0,
+          "10": 1,
+          "11": 17
+        },
+        "n": 100,
+        "range_labels": {
+          "0/0": 66,
+          "0/01": 1,
+          "0/1": 0,
+          "01/0": 15,
+          "01/01": 0,
+          "01/1": 5,
+          "1/0": 1,
+          "1/01": 0,
+          "1/1": 12
+        }
+      },
+      "level2": {
+        "cartesian_count_bounds": {
+          "B_minus_A": [
+            8,
+            28
+          ],
+          "both_pass": [
+            22,
+            37
+          ],
+          "discordant": [
+            11,
+            29
+          ]
+        },
+        "mean_labels": {
+          "00": 52,
+          "01": 15,
+          "10": 0,
+          "11": 33
+        },
+        "n": 100,
+        "range_labels": {
+          "0/0": 49,
+          "0/01": 2,
+          "0/1": 11,
+          "01/0": 1,
+          "01/01": 2,
+          "01/1": 13,
+          "1/0": 0,
+          "1/01": 0,
+          "1/1": 22
+        }
+      },
+      "level3": {
+        "cartesian_count_bounds": {
+          "B_minus_A": [
+            -12,
+            6
+          ],
+          "both_pass": [
+            5,
+            14
+          ],
+          "discordant": [
+            4,
+            18
+          ]
+        },
+        "mean_labels": {
+          "00": 33,
+          "01": 1,
+          "10": 5,
+          "11": 11
+        },
+        "n": 50,
+        "range_labels": {
+          "0/0": 27,
+          "0/01": 1,
+          "0/1": 1,
+          "01/0": 4,
+          "01/01": 4,
+          "01/1": 3,
+          "1/0": 3,
+          "1/01": 2,
+          "1/1": 5
+        }
+      }
+    },
+    "2": {
+      "all": {
+        "cartesian_count_bounds": {
+          "B_minus_A": [
+            -12,
+            34
+          ],
+          "both_pass": [
+            14,
+            35
+          ],
+          "discordant": [
+            15,
+            58
+          ]
+        },
+        "mean_labels": {
+          "00": 194,
+          "01": 17,
+          "10": 8,
+          "11": 31
+        },
+        "n": 250,
+        "range_labels": {
+          "0/0": 178,
+          "0/01": 4,
+          "0/1": 12,
+          "01/0": 18,
+          "01/01": 3,
+          "01/1": 18,
+          "1/0": 3,
+          "1/01": 0,
+          "1/1": 14
+        }
+      },
+      "level1": {
+        "cartesian_count_bounds": {
+          "B_minus_A": [
+            -8,
+            3
+          ],
+          "both_pass": [
+            8,
+            12
+          ],
+          "discordant": [
+            3,
+            14
+          ]
+        },
+        "mean_labels": {
+          "00": 84,
+          "01": 2,
+          "10": 3,
+          "11": 11
+        },
+        "n": 100,
+        "range_labels": {
+          "0/0": 78,
+          "0/01": 0,
+          "0/1": 1,
+          "01/0": 7,
+          "01/01": 0,
+          "01/1": 4,
+          "1/0": 2,
+          "1/01": 0,
+          "1/1": 8
+        }
+      },
+      "level2": {
+        "cartesian_count_bounds": {
+          "B_minus_A": [
+            2,
+            27
+          ],
+          "both_pass": [
+            6,
+            20
+          ],
+          "discordant": [
+            10,
+            33
+          ]
+        },
+        "mean_labels": {
+          "00": 67,
+          "01": 14,
+          "10": 2,
+          "11": 17
+        },
+        "n": 100,
+        "range_labels": {
+          "0/0": 61,
+          "0/01": 3,
+          "0/1": 10,
+          "01/0": 6,
+          "01/01": 2,
+          "01/1": 12,
+          "1/0": 0,
+          "1/01": 0,
+          "1/1": 6
+        }
+      },
+      "level3": {
+        "cartesian_count_bounds": {
+          "B_minus_A": [
+            -6,
+            4
+          ],
+          "both_pass": [
+            0,
+            3
+          ],
+          "discordant": [
+            2,
+            11
+          ]
+        },
+        "mean_labels": {
+          "00": 43,
+          "01": 1,
+          "10": 3,
+          "11": 3
+        },
+        "n": 50,
+        "range_labels": {
+          "0/0": 39,
+          "0/01": 1,
+          "0/1": 1,
+          "01/0": 5,
+          "01/01": 1,
+          "01/1": 2,
+          "1/0": 1,
+          "1/01": 0,
+          "1/1": 0
+        }
+      }
+    }
+  },
+  "roster_sha256": "e37b76e1771ee26581e70b947ce71dfe41930f1702ed02c41cc28964e5e9c0eb",
+  "schema": "kernelbench-baseline-portability.v1",
+  "scope": "archived reference timing summaries; no candidate correctness, GPU rerun or historical trial pairing",
+  "sources": [
+    {
+      "bytes": 68053,
+      "git_blob": "14a3f7bd2f9c3f3c839a10b175e1b43739579e2e",
+      "path": "results/timing/H100_Modal/baseline_time_torch.json",
+      "reported_hardware": "NVIDIA H100 80GB HBM3",
+      "rows": 250,
+      "sha256": "8e8f4c262ce4ad0aa074c095ba90690f89cc4d0cdb644b842e3a6bea3762bd22"
+    },
+    {
+      "bytes": 67976,
+      "git_blob": "f2d2486ab351e2bc611f27eff370ac277dcb8cf2",
+      "path": "results/timing/H100_Modal/baseline_time_torch_compile_inductor_default.json",
+      "reported_hardware": "NVIDIA H100 80GB HBM3",
+      "rows": 250,
+      "sha256": "893d6e8836aad252a5b927350a2c196931793fd4f95157d4f8af80f211a45459"
+    },
+    {
+      "bytes": 41244,
+      "git_blob": "28f51cedea9ca414a4e27a766e627760985320eb",
+      "path": "results/timing/H100_PCIe_LambdaLabs/baseline_time_torch.json",
+      "reported_hardware": "NVIDIA H100 PCIe",
+      "rows": 250,
+      "sha256": "0da6e4a2e97916dc1cbc8fa5ee61985e85badda6b3f45f1d49fc91939130f699"
+    },
+    {
+      "bytes": 41237,
+      "git_blob": "a771d824edf4f57af85d9e5c951c981a4aac9b4f",
+      "path": "results/timing/H100_PCIe_LambdaLabs/baseline_time_torch_compile_inductor_default.json",
+      "reported_hardware": "NVIDIA H100 PCIe",
+      "rows": 250,
+      "sha256": "5973a32e2645e67580b42fde462616ad072d4236885c1f999b1114b9fb812a13"
+    }
+  ],
+  "threshold_rule": "eager_time > threshold * compile_time"
+}
