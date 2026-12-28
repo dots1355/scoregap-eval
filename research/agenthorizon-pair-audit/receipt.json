@@ -1,0 +1,450 @@
+{
+  "github_revision": "ffd887315b22f919758a3b3e70953658f2dcf588",
+  "hf_revision": "c9fcd9fd857657cb86ae2b3cc35ea2271889bec1",
+  "label_sources": [
+    {
+      "bytes": 163456,
+      "git_blob": "7cc0666da87e57c7c8ab589dc6d81f43a2009e87",
+      "path": "AgentHorizon.jsonl",
+      "sha256": "66d2d9502180f2120c0833bf93392ba93de03eedb56aeaa901a4fa1628b721a9"
+    },
+    {
+      "bytes": 210569,
+      "git_blob": "f033fcabbdc7653101c394deadfd19eceb283dcb",
+      "path": "AgentHorizon-Simple.jsonl",
+      "sha256": "64b8af8b2066f9bcf92bb8c161b3713e1fabe2b12c3c5d991a860bc9a5b94ed4"
+    }
+  ],
+  "paired": {
+    "counts": [
+      {
+        "negative": 318,
+        "positive": 287
+      },
+      {
+        "negative": 532,
+        "positive": 236
+      }
+    ],
+    "cross_split_origins": {
+      "instruction_id": {
+        "distinct_shared": 330,
+        "rows_in_A": 330,
+        "rows_in_B": 330
+      },
+      "steps_id": {
+        "distinct_shared": 329,
+        "rows_in_A": 329,
+        "rows_in_B": 329
+      }
+    },
+    "distinct_recordings": 850,
+    "families": 425,
+    "families_in_A": 337,
+    "families_in_B": 378,
+    "family_rows_in_shared": [
+      488,
+      527
+    ],
+    "family_size_histogram": {
+      "2": 105,
+      "3": 117,
+      "4": 203
+    },
+    "family_split_histogram": {
+      "0/2": 46,
+      "0/3": 19,
+      "0/4": 23,
+      "1/1": 27,
+      "1/2": 55,
+      "1/3": 44,
+      "2/0": 32,
+      "2/1": 36,
+      "2/2": 94,
+      "3/0": 7,
+      "3/1": 34,
+      "4/0": 8
+    },
+    "matched_pair_matrix": [
+      [
+        74,
+        213
+      ],
+      [
+        116,
+        120
+      ]
+    ],
+    "matched_recording_contrasts": 523,
+    "shared_families": 290,
+    "unmatched_negative_counts": [
+      128,
+      199
+    ]
+  },
+  "reported_runs": [
+    {
+      "interface": "Claude Code",
+      "joint_correct_bounds": [
+        183,
+        321
+      ],
+      "model": "Claude Haiku 4.5",
+      "recovered_correct_counts": [
+        139,
+        202,
+        182,
+        510
+      ],
+      "reported_balanced_accuracy": [
+        "56.0",
+        "86.5"
+      ],
+      "reported_class_percentages": [
+        "48.4",
+        "63.5",
+        "77.1",
+        "95.9"
+      ]
+    },
+    {
+      "interface": "Claude Code",
+      "joint_correct_bounds": [
+        346,
+        436
+      ],
+      "model": "Claude Opus 4.7",
+      "recovered_correct_counts": [
+        225,
+        244,
+        211,
+        516
+      ],
+      "reported_balanced_accuracy": [
+        "77.6",
+        "93.2"
+      ],
+      "reported_class_percentages": [
+        "78.4",
+        "76.7",
+        "89.4",
+        "97.0"
+      ]
+    },
+    {
+      "interface": "Codex",
+      "joint_correct_bounds": [
+        284,
+        397
+      ],
+      "model": "GPT-5.4 mini",
+      "recovered_correct_counts": [
+        195,
+        229,
+        202,
+        508
+      ],
+      "reported_balanced_accuracy": [
+        "70.0",
+        "90.5"
+      ],
+      "reported_class_percentages": [
+        "67.9",
+        "72.0",
+        "85.6",
+        "95.5"
+      ]
+    },
+    {
+      "interface": "Codex",
+      "joint_correct_bounds": [
+        377,
+        414
+      ],
+      "model": "GPT-5.5",
+      "recovered_correct_counts": [
+        217,
+        288,
+        197,
+        525
+      ],
+      "reported_balanced_accuracy": [
+        "83.1",
+        "91.1"
+      ],
+      "reported_class_percentages": [
+        "75.6",
+        "90.6",
+        "83.5",
+        "98.7"
+      ]
+    },
+    {
+      "interface": "Codex",
+      "joint_correct_bounds": [
+        47,
+        248
+      ],
+      "model": "Gemini 3.1 Flash Lite",
+      "recovered_correct_counts": [
+        103,
+        174,
+        145,
+        475
+      ],
+      "reported_balanced_accuracy": [
+        "45.3",
+        "75.4"
+      ],
+      "reported_class_percentages": [
+        "35.9",
+        "54.7",
+        "61.4",
+        "89.3"
+      ]
+    },
+    {
+      "interface": "Gemini CLI",
+      "joint_correct_bounds": [
+        54,
+        340
+      ],
+      "model": "Gemini 3.1 Flash Lite",
+      "recovered_correct_counts": [
+        159,
+        131,
+        181,
+        433
+      ],
+      "reported_balanced_accuracy": [
+        "48.3",
+        "79.0"
+      ],
+      "reported_class_percentages": [
+        "55.4",
+        "41.2",
+        "76.7",
+        "81.4"
+      ]
+    },
+    {
+      "interface": "OpenCode",
+      "joint_correct_bounds": [
+        117,
+        291
+      ],
+      "model": "Gemini 3.1 Flash Lite",
+      "recovered_correct_counts": [
+        115,
+        183,
+        176,
+        493
+      ],
+      "reported_balanced_accuracy": [
+        "48.8",
+        "83.6"
+      ],
+      "reported_class_percentages": [
+        "40.1",
+        "57.5",
+        "74.6",
+        "92.7"
+      ]
+    },
+    {
+      "interface": "OpenHands",
+      "joint_correct_bounds": [
+        35,
+        192
+      ],
+      "model": "Gemini 3.1 Flash Lite",
+      "recovered_correct_counts": [
+        82,
+        210,
+        110,
+        483
+      ],
+      "reported_balanced_accuracy": [
+        "47.3",
+        "68.7"
+      ],
+      "reported_class_percentages": [
+        "28.6",
+        "66.0",
+        "46.6",
+        "90.8"
+      ]
+    },
+    {
+      "interface": "Gemini CLI",
+      "joint_correct_bounds": [
+        325,
+        361
+      ],
+      "model": "Gemini 3.1 Pro",
+      "recovered_correct_counts": [
+        194,
+        290,
+        167,
+        524
+      ],
+      "reported_balanced_accuracy": [
+        "79.4",
+        "84.6"
+      ],
+      "reported_class_percentages": [
+        "67.6",
+        "91.2",
+        "70.8",
+        "98.5"
+      ]
+    },
+    {
+      "interface": "OpenCode",
+      "joint_correct_bounds": [
+        0,
+        385
+      ],
+      "model": "Gemma 4 26B-A4B",
+      "recovered_correct_counts": [
+        200,
+        78,
+        200,
+        307
+      ],
+      "reported_balanced_accuracy": [
+        "47.1",
+        "71.2"
+      ],
+      "reported_class_percentages": [
+        "69.7",
+        "24.5",
+        "84.7",
+        "57.7"
+      ]
+    },
+    {
+      "interface": "OpenCode",
+      "joint_correct_bounds": [
+        122,
+        384
+      ],
+      "model": "Gemma 4 31B",
+      "recovered_correct_counts": [
+        174,
+        90,
+        212,
+        458
+      ],
+      "reported_balanced_accuracy": [
+        "44.5",
+        "88.0"
+      ],
+      "reported_class_percentages": [
+        "60.6",
+        "28.3",
+        "89.8",
+        "86.1"
+      ]
+    },
+    {
+      "interface": "OpenCode",
+      "joint_correct_bounds": [
+        149,
+        346
+      ],
+      "model": "Qwen 3.5 122B-A10B (splitter)",
+      "recovered_correct_counts": [
+        115,
+        117,
+        231,
+        525
+      ],
+      "reported_balanced_accuracy": [
+        "38.4",
+        "98.3"
+      ],
+      "reported_class_percentages": [
+        "40.1",
+        "36.8",
+        "97.9",
+        "98.7"
+      ]
+    },
+    {
+      "interface": "OpenCode",
+      "joint_correct_bounds": [
+        305,
+        433
+      ],
+      "model": "Qwen 3.6 27B",
+      "recovered_correct_counts": [
+        223,
+        211,
+        210,
+        511
+      ],
+      "reported_balanced_accuracy": [
+        "72.0",
+        "92.5"
+      ],
+      "reported_class_percentages": [
+        "77.7",
+        "66.4",
+        "89.0",
+        "96.1"
+      ]
+    },
+    {
+      "interface": "OpenHands",
+      "joint_correct_bounds": [
+        148,
+        378
+      ],
+      "model": "Qwen 3.6 27B",
+      "recovered_correct_counts": [
+        190,
+        157,
+        188,
+        463
+      ],
+      "reported_balanced_accuracy": [
+        "57.8",
+        "83.3"
+      ],
+      "reported_class_percentages": [
+        "66.2",
+        "49.4",
+        "79.7",
+        "87.0"
+      ]
+    },
+    {
+      "interface": "OpenCode",
+      "joint_correct_bounds": [
+        231,
+        423
+      ],
+      "model": "Qwen 3.6 35B-A3B",
+      "recovered_correct_counts": [
+        223,
+        173,
+        200,
+        485
+      ],
+      "reported_balanced_accuracy": [
+        "66.1",
+        "88.0"
+      ],
+      "reported_class_percentages": [
+        "77.7",
+        "54.4",
+        "84.7",
+        "91.2"
+      ]
+    }
+  ],
+  "schema": "agenthorizon-legacy-pair-audit.v1",
+  "scope": "legacy Qwen-defined 605/768 difficulty partition; not the revised held-out development partition",
+  "supplement_sha256": "3eb0f4d68e2427f0fa3bc78259665ec76ec7292a212631077393262e30e0e554"
+}
