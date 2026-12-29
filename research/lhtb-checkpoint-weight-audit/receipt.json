@@ -1,0 +1,1525 @@
+{
+  "hf_revision": "fc825edbd5822b13644ab894222e42db3986ab4a",
+  "runs": [
+    {
+      "all_checkpoint_events": {
+        "equal_task_mean": "0.43510853",
+        "equal_task_share": "0.02380952",
+        "event_pooled_mean": "0.44689527",
+        "events": 390,
+        "max_task_event_share": "0.09487179",
+        "max_task_events": 37,
+        "pooled_minus_equal": "0.01178674",
+        "tasks": 42,
+        "weight_concentration_equivalent_tasks": "29.16027607"
+      },
+      "cohort_counts": {
+        "beyond_180_excluded": 6,
+        "disqualified": 5,
+        "final_result": 42,
+        "outside_recorded_duration_excluded": 8,
+        "reconstruction_excluded": 30
+      },
+      "configuration": "terminus-2__deepseek-v4-flash-3h",
+      "peak_vs_final": {
+        "final_eq_1": 2,
+        "final_ge_0.95": 5,
+        "final_mean": "0.49475207",
+        "gap_gt_0.01": 6,
+        "gap_gt_0.05": 3,
+        "mean_peak_gap": "0.02004450",
+        "paired_tasks": 42,
+        "peak_eq_1": 2,
+        "peak_ge_0.95": 7,
+        "retrospective_peak_mean": "0.51479657"
+      },
+      "time_bins": [
+        {
+          "equal_task_mean": "0.42236322",
+          "equal_task_share": "0.05000000",
+          "event_pooled_mean": "0.47065520",
+          "events": 22,
+          "max_task_event_share": "0.09090909",
+          "max_task_events": 2,
+          "pooled_minus_equal": "0.04829198",
+          "tasks": 20,
+          "weight_concentration_equivalent_tasks": "18.61538462"
+        },
+        {
+          "equal_task_mean": "0.36607371",
+          "equal_task_share": "0.02380952",
+          "event_pooled_mean": "0.41132422",
+          "events": 48,
+          "max_task_event_share": "0.08333333",
+          "max_task_events": 4,
+          "pooled_minus_equal": "0.04525051",
+          "tasks": 42,
+          "weight_concentration_equivalent_tasks": "33.88235294"
+        },
+        {
+          "equal_task_mean": "0.37590357",
+          "equal_task_share": "0.02439024",
+          "event_pooled_mean": "0.44164168",
+          "events": 53,
+          "max_task_event_share": "0.13207547",
+          "max_task_events": 7,
+          "pooled_minus_equal": "0.06573811",
+          "tasks": 41,
+          "weight_concentration_equivalent_tasks": "23.60504202"
+        },
+        {
+          "equal_task_mean": "0.41073831",
+          "equal_task_share": "0.02439024",
+          "event_pooled_mean": "0.44877717",
+          "events": 61,
+          "max_task_event_share": "0.11475410",
+          "max_task_events": 7,
+          "pooled_minus_equal": "0.03803886",
+          "tasks": 41,
+          "weight_concentration_equivalent_tasks": "26.39007092"
+        },
+        {
+          "equal_task_mean": "0.45395610",
+          "equal_task_share": "0.02631579",
+          "event_pooled_mean": "0.51505779",
+          "events": 65,
+          "max_task_event_share": "0.12307692",
+          "max_task_events": 8,
+          "pooled_minus_equal": "0.06110169",
+          "tasks": 38,
+          "weight_concentration_equivalent_tasks": "24.14285714"
+        },
+        {
+          "equal_task_mean": "0.45819048",
+          "equal_task_share": "0.02500000",
+          "event_pooled_mean": "0.42503549",
+          "events": 141,
+          "max_task_event_share": "0.08510638",
+          "max_task_events": 12,
+          "pooled_minus_equal": "-0.03315499",
+          "tasks": 40,
+          "weight_concentration_equivalent_tasks": "22.72114286"
+        }
+      ]
+    },
+    {
+      "all_checkpoint_events": {
+        "equal_task_mean": "0.39355867",
+        "equal_task_share": "0.02702703",
+        "event_pooled_mean": "0.47501584",
+        "events": 696,
+        "max_task_event_share": "0.16379310",
+        "max_task_events": 114,
+        "pooled_minus_equal": "0.08145717",
+        "tasks": 37,
+        "weight_concentration_equivalent_tasks": "17.52590449"
+      },
+      "cohort_counts": {
+        "beyond_180_excluded": 8,
+        "disqualified": 10,
+        "final_result": 37,
+        "outside_recorded_duration_excluded": 5,
+        "reconstruction_excluded": 30
+      },
+      "configuration": "terminus-2__deepseek-v4-pro-3h",
+      "peak_vs_final": {
+        "final_eq_1": 2,
+        "final_ge_0.95": 4,
+        "final_mean": "0.44514268",
+        "gap_gt_0.01": 7,
+        "gap_gt_0.05": 3,
+        "mean_peak_gap": "0.03574929",
+        "paired_tasks": 37,
+        "peak_eq_1": 3,
+        "peak_ge_0.95": 7,
+        "retrospective_peak_mean": "0.48089196"
+      },
+      "time_bins": [
+        {
+          "equal_task_mean": "0.38835021",
+          "equal_task_share": "0.07142857",
+          "event_pooled_mean": "0.57211581",
+          "events": 30,
+          "max_task_event_share": "0.30000000",
+          "max_task_events": 9,
+          "pooled_minus_equal": "0.18376560",
+          "tasks": 14,
+          "weight_concentration_equivalent_tasks": "6.81818182"
+        },
+        {
+          "equal_task_mean": "0.27490488",
+          "equal_task_share": "0.02702703",
+          "event_pooled_mean": "0.45998913",
+          "events": 81,
+          "max_task_event_share": "0.25925926",
+          "max_task_events": 21,
+          "pooled_minus_equal": "0.18508424",
+          "tasks": 37,
+          "weight_concentration_equivalent_tasks": "11.33160622"
+        },
+        {
+          "equal_task_mean": "0.32410847",
+          "equal_task_share": "0.02777778",
+          "event_pooled_mean": "0.51425407",
+          "events": 97,
+          "max_task_event_share": "0.24742268",
+          "max_task_events": 24,
+          "pooled_minus_equal": "0.19014560",
+          "tasks": 36,
+          "weight_concentration_equivalent_tasks": "11.34981906"
+        },
+        {
+          "equal_task_mean": "0.37731079",
+          "equal_task_share": "0.02702703",
+          "event_pooled_mean": "0.52563277",
+          "events": 100,
+          "max_task_event_share": "0.20000000",
+          "max_task_events": 20,
+          "pooled_minus_equal": "0.14832198",
+          "tasks": 37,
+          "weight_concentration_equivalent_tasks": "15.15151515"
+        },
+        {
+          "equal_task_mean": "0.37040885",
+          "equal_task_share": "0.02941176",
+          "event_pooled_mean": "0.48863457",
+          "events": 128,
+          "max_task_event_share": "0.14843750",
+          "max_task_events": 19,
+          "pooled_minus_equal": "0.11822571",
+          "tasks": 34,
+          "weight_concentration_equivalent_tasks": "16.65040650"
+        },
+        {
+          "equal_task_mean": "0.41166502",
+          "equal_task_share": "0.02941176",
+          "event_pooled_mean": "0.42768185",
+          "events": 260,
+          "max_task_event_share": "0.10000000",
+          "max_task_events": 26,
+          "pooled_minus_equal": "0.01601683",
+          "tasks": 34,
+          "weight_concentration_equivalent_tasks": "19.20454545"
+        }
+      ]
+    },
+    {
+      "all_checkpoint_events": {
+        "equal_task_mean": "0.34230805",
+        "equal_task_share": "0.03333333",
+        "event_pooled_mean": "0.37115517",
+        "events": 403,
+        "max_task_event_share": "0.12655087",
+        "max_task_events": 51,
+        "pooled_minus_equal": "0.02884712",
+        "tasks": 30,
+        "weight_concentration_equivalent_tasks": "16.66587994"
+      },
+      "cohort_counts": {
+        "beyond_180_excluded": 2,
+        "checkpoint_fallback": 16,
+        "disqualified": 1,
+        "final_result": 30,
+        "outside_recorded_duration_excluded": 2,
+        "reconstruction_excluded": 30
+      },
+      "configuration": "terminus-2__doubao-seed-2.1-pro-3h",
+      "peak_vs_final": {
+        "final_eq_1": 1,
+        "final_ge_0.95": 1,
+        "final_mean": "0.32090180",
+        "gap_gt_0.01": 9,
+        "gap_gt_0.05": 7,
+        "mean_peak_gap": "0.07150565",
+        "paired_tasks": 30,
+        "peak_eq_1": 1,
+        "peak_ge_0.95": 2,
+        "retrospective_peak_mean": "0.39240745"
+      },
+      "time_bins": [
+        {
+          "equal_task_mean": "0.48838245",
+          "equal_task_share": "0.16666667",
+          "event_pooled_mean": "0.53506224",
+          "events": 9,
+          "max_task_event_share": "0.22222222",
+          "max_task_events": 2,
+          "pooled_minus_equal": "0.04667979",
+          "tasks": 6,
+          "weight_concentration_equivalent_tasks": "5.40000000"
+        },
+        {
+          "equal_task_mean": "0.25253656",
+          "equal_task_share": "0.03448276",
+          "event_pooled_mean": "0.26764908",
+          "events": 41,
+          "max_task_event_share": "0.07317073",
+          "max_task_events": 3,
+          "pooled_minus_equal": "0.01511252",
+          "tasks": 29,
+          "weight_concentration_equivalent_tasks": "24.36231884"
+        },
+        {
+          "equal_task_mean": "0.34208146",
+          "equal_task_share": "0.03333333",
+          "event_pooled_mean": "0.38619248",
+          "events": 49,
+          "max_task_event_share": "0.10204082",
+          "max_task_events": 5,
+          "pooled_minus_equal": "0.04411102",
+          "tasks": 30,
+          "weight_concentration_equivalent_tasks": "21.24778761"
+        },
+        {
+          "equal_task_mean": "0.32060482",
+          "equal_task_share": "0.03448276",
+          "event_pooled_mean": "0.36737402",
+          "events": 67,
+          "max_task_event_share": "0.16417910",
+          "max_task_events": 11,
+          "pooled_minus_equal": "0.04676920",
+          "tasks": 29,
+          "weight_concentration_equivalent_tasks": "15.32081911"
+        },
+        {
+          "equal_task_mean": "0.33953753",
+          "equal_task_share": "0.03333333",
+          "event_pooled_mean": "0.38001311",
+          "events": 100,
+          "max_task_event_share": "0.17000000",
+          "max_task_events": 17,
+          "pooled_minus_equal": "0.04047557",
+          "tasks": 30,
+          "weight_concentration_equivalent_tasks": "13.40482574"
+        },
+        {
+          "equal_task_mean": "0.33437337",
+          "equal_task_share": "0.03571429",
+          "event_pooled_mean": "0.38136904",
+          "events": 137,
+          "max_task_event_share": "0.13138686",
+          "max_task_events": 18,
+          "pooled_minus_equal": "0.04699567",
+          "tasks": 28,
+          "weight_concentration_equivalent_tasks": "14.10142750"
+        }
+      ]
+    },
+    {
+      "all_checkpoint_events": {
+        "equal_task_mean": "0.31211261",
+        "equal_task_share": "0.02631579",
+        "event_pooled_mean": "0.65257385",
+        "events": 2589,
+        "max_task_event_share": "0.59945925",
+        "max_task_events": 1552,
+        "pooled_minus_equal": "0.34046124",
+        "tasks": 38,
+        "weight_concentration_equivalent_tasks": "2.58903500"
+      },
+      "cohort_counts": {
+        "beyond_180_excluded": 2,
+        "checkpoint_fallback": 4,
+        "final_result": 38,
+        "missing_final": 5,
+        "outside_recorded_duration_excluded": 16,
+        "reconstruction_excluded": 30
+      },
+      "configuration": "terminus-2__gemini-3.1-pro-3h",
+      "peak_vs_final": {
+        "final_eq_1": 1,
+        "final_ge_0.95": 1,
+        "final_mean": "0.31611531",
+        "gap_gt_0.01": 19,
+        "gap_gt_0.05": 15,
+        "mean_peak_gap": "0.10104430",
+        "paired_tasks": 38,
+        "peak_eq_1": 1,
+        "peak_ge_0.95": 3,
+        "retrospective_peak_mean": "0.41715961"
+      },
+      "time_bins": [
+        {
+          "equal_task_mean": "0.27761124",
+          "equal_task_share": "0.03846154",
+          "event_pooled_mean": "0.33258192",
+          "events": 83,
+          "max_task_event_share": "0.12048193",
+          "max_task_events": 10,
+          "pooled_minus_equal": "0.05497068",
+          "tasks": 26,
+          "weight_concentration_equivalent_tasks": "17.52926209"
+        },
+        {
+          "equal_task_mean": "0.29270944",
+          "equal_task_share": "0.02631579",
+          "event_pooled_mean": "0.28814652",
+          "events": 119,
+          "max_task_event_share": "0.08403361",
+          "max_task_events": 10,
+          "pooled_minus_equal": "-0.00456292",
+          "tasks": 38,
+          "weight_concentration_equivalent_tasks": "24.88752197"
+        },
+        {
+          "equal_task_mean": "0.29710988",
+          "equal_task_share": "0.02777778",
+          "event_pooled_mean": "0.46323017",
+          "events": 175,
+          "max_task_event_share": "0.36000000",
+          "max_task_events": 63,
+          "pooled_minus_equal": "0.16612029",
+          "tasks": 36,
+          "weight_concentration_equivalent_tasks": "6.79197161"
+        },
+        {
+          "equal_task_mean": "0.30246154",
+          "equal_task_share": "0.02702703",
+          "event_pooled_mean": "0.54273614",
+          "events": 230,
+          "max_task_event_share": "0.40000000",
+          "max_task_events": 92,
+          "pooled_minus_equal": "0.24027460",
+          "tasks": 37,
+          "weight_concentration_equivalent_tasks": "5.18729163"
+        },
+        {
+          "equal_task_mean": "0.28680802",
+          "equal_task_share": "0.02702703",
+          "event_pooled_mean": "0.72473902",
+          "events": 928,
+          "max_task_event_share": "0.78340517",
+          "max_task_events": 727,
+          "pooled_minus_equal": "0.43793100",
+          "tasks": 37,
+          "weight_concentration_equivalent_tasks": "1.60233396"
+        },
+        {
+          "equal_task_mean": "0.32206721",
+          "equal_task_share": "0.02857143",
+          "event_pooled_mean": "0.71078515",
+          "events": 1054,
+          "max_task_event_share": "0.69070209",
+          "max_task_events": 728,
+          "pooled_minus_equal": "0.38871794",
+          "tasks": 35,
+          "weight_concentration_equivalent_tasks": "1.93118818"
+        }
+      ]
+    },
+    {
+      "all_checkpoint_events": {
+        "equal_task_mean": "0.39642585",
+        "equal_task_share": "0.02439024",
+        "event_pooled_mean": "0.40291982",
+        "events": 289,
+        "max_task_event_share": "0.06228374",
+        "max_task_events": 18,
+        "pooled_minus_equal": "0.00649398",
+        "tasks": 41,
+        "weight_concentration_equivalent_tasks": "35.04867814"
+      },
+      "cohort_counts": {
+        "disqualified": 1,
+        "final_result": 41,
+        "missing_final": 5,
+        "outside_recorded_duration_excluded": 12,
+        "reconstruction_excluded": 30
+      },
+      "configuration": "terminus-2__gemini-3.8-flash-3h",
+      "peak_vs_final": {
+        "final_eq_1": 2,
+        "final_ge_0.95": 6,
+        "final_mean": "0.36950303",
+        "gap_gt_0.01": 8,
+        "gap_gt_0.05": 6,
+        "mean_peak_gap": "0.10583286",
+        "paired_tasks": 41,
+        "peak_eq_1": 2,
+        "peak_ge_0.95": 7,
+        "retrospective_peak_mean": "0.47533589"
+      },
+      "time_bins": [
+        {
+          "equal_task_mean": "0.43180704",
+          "equal_task_share": "0.05000000",
+          "event_pooled_mean": "0.40709686",
+          "events": 26,
+          "max_task_event_share": "0.11538462",
+          "max_task_events": 3,
+          "pooled_minus_equal": "-0.02471019",
+          "tasks": 20,
+          "weight_concentration_equivalent_tasks": "16.90000000"
+        },
+        {
+          "equal_task_mean": "0.34050175",
+          "equal_task_share": "0.02439024",
+          "event_pooled_mean": "0.32045166",
+          "events": 58,
+          "max_task_event_share": "0.05172414",
+          "max_task_events": 3,
+          "pooled_minus_equal": "-0.02005010",
+          "tasks": 41,
+          "weight_concentration_equivalent_tasks": "35.04166667"
+        },
+        {
+          "equal_task_mean": "0.38808036",
+          "equal_task_share": "0.02564103",
+          "event_pooled_mean": "0.37340158",
+          "events": 54,
+          "max_task_event_share": "0.09259259",
+          "max_task_events": 5,
+          "pooled_minus_equal": "-0.01467878",
+          "tasks": 39,
+          "weight_concentration_equivalent_tasks": "29.16000000"
+        },
+        {
+          "equal_task_mean": "0.40422205",
+          "equal_task_share": "0.02500000",
+          "event_pooled_mean": "0.44120824",
+          "events": 52,
+          "max_task_event_share": "0.05769231",
+          "max_task_events": 3,
+          "pooled_minus_equal": "0.03698619",
+          "tasks": 40,
+          "weight_concentration_equivalent_tasks": "33.80000000"
+        },
+        {
+          "equal_task_mean": "0.39849041",
+          "equal_task_share": "0.02631579",
+          "event_pooled_mean": "0.42101106",
+          "events": 51,
+          "max_task_event_share": "0.07843137",
+          "max_task_events": 4,
+          "pooled_minus_equal": "0.02252064",
+          "tasks": 38,
+          "weight_concentration_equivalent_tasks": "30.60000000"
+        },
+        {
+          "equal_task_mean": "0.42129481",
+          "equal_task_share": "0.03448276",
+          "event_pooled_mean": "0.47281327",
+          "events": 48,
+          "max_task_event_share": "0.10416667",
+          "max_task_events": 5,
+          "pooled_minus_equal": "0.05151846",
+          "tasks": 29,
+          "weight_concentration_equivalent_tasks": "22.58823529"
+        }
+      ]
+    },
+    {
+      "all_checkpoint_events": {
+        "equal_task_mean": "0.38945249",
+        "equal_task_share": "0.02127660",
+        "event_pooled_mean": "0.42331126",
+        "events": 1247,
+        "max_task_event_share": "0.10505213",
+        "max_task_events": 131,
+        "pooled_minus_equal": "0.03385876",
+        "tasks": 47,
+        "weight_concentration_equivalent_tasks": "26.28347109"
+      },
+      "cohort_counts": {
+        "beyond_180_excluded": 9,
+        "final_result": 47,
+        "outside_recorded_duration_excluded": 9,
+        "reconstruction_excluded": 30
+      },
+      "configuration": "terminus-2__glm-5.2-3h",
+      "peak_vs_final": {
+        "final_eq_1": 2,
+        "final_ge_0.95": 4,
+        "final_mean": "0.41164732",
+        "gap_gt_0.01": 9,
+        "gap_gt_0.05": 7,
+        "mean_peak_gap": "0.02957979",
+        "paired_tasks": 47,
+        "peak_eq_1": 2,
+        "peak_ge_0.95": 5,
+        "retrospective_peak_mean": "0.44122711"
+      },
+      "time_bins": [
+        {
+          "equal_task_mean": "0.32271343",
+          "equal_task_share": "0.05882353",
+          "event_pooled_mean": "0.40812142",
+          "events": 20,
+          "max_task_event_share": "0.20000000",
+          "max_task_events": 4,
+          "pooled_minus_equal": "0.08540799",
+          "tasks": 17,
+          "weight_concentration_equivalent_tasks": "12.50000000"
+        },
+        {
+          "equal_task_mean": "0.26723422",
+          "equal_task_share": "0.02127660",
+          "event_pooled_mean": "0.31350687",
+          "events": 74,
+          "max_task_event_share": "0.06756757",
+          "max_task_events": 5,
+          "pooled_minus_equal": "0.04627265",
+          "tasks": 47,
+          "weight_concentration_equivalent_tasks": "34.22500000"
+        },
+        {
+          "equal_task_mean": "0.33531212",
+          "equal_task_share": "0.02173913",
+          "event_pooled_mean": "0.39146025",
+          "events": 142,
+          "max_task_event_share": "0.09859155",
+          "max_task_events": 14,
+          "pooled_minus_equal": "0.05614813",
+          "tasks": 46,
+          "weight_concentration_equivalent_tasks": "24.71078431"
+        },
+        {
+          "equal_task_mean": "0.36100518",
+          "equal_task_share": "0.02222222",
+          "event_pooled_mean": "0.47258549",
+          "events": 242,
+          "max_task_event_share": "0.16942149",
+          "max_task_events": 41,
+          "pooled_minus_equal": "0.11158031",
+          "tasks": 45,
+          "weight_concentration_equivalent_tasks": "16.51551043"
+        },
+        {
+          "equal_task_mean": "0.37161334",
+          "equal_task_share": "0.02222222",
+          "event_pooled_mean": "0.38967485",
+          "events": 287,
+          "max_task_event_share": "0.11846690",
+          "max_task_events": 34,
+          "pooled_minus_equal": "0.01806151",
+          "tasks": 45,
+          "weight_concentration_equivalent_tasks": "22.02968708"
+        },
+        {
+          "equal_task_mean": "0.38992111",
+          "equal_task_share": "0.02272727",
+          "event_pooled_mean": "0.44547194",
+          "events": 482,
+          "max_task_event_share": "0.07468880",
+          "max_task_events": 36,
+          "pooled_minus_equal": "0.05555083",
+          "tasks": 44,
+          "weight_concentration_equivalent_tasks": "28.63248706"
+        }
+      ]
+    },
+    {
+      "all_checkpoint_events": {
+        "equal_task_mean": "0.29915783",
+        "equal_task_share": "0.02380952",
+        "event_pooled_mean": "0.34637327",
+        "events": 287,
+        "max_task_event_share": "0.05923345",
+        "max_task_events": 17,
+        "pooled_minus_equal": "0.04721545",
+        "tasks": 42,
+        "weight_concentration_equivalent_tasks": "36.07928165"
+      },
+      "cohort_counts": {
+        "disqualified": 5,
+        "final_result": 42,
+        "outside_recorded_duration_excluded": 2,
+        "reconstruction_excluded": 30
+      },
+      "configuration": "terminus-2__glm-5.3-3h",
+      "peak_vs_final": {
+        "final_eq_1": 3,
+        "final_ge_0.95": 6,
+        "final_mean": "0.40264124",
+        "gap_gt_0.01": 7,
+        "gap_gt_0.05": 5,
+        "mean_peak_gap": "0.01134494",
+        "paired_tasks": 42,
+        "peak_eq_1": 3,
+        "peak_ge_0.95": 6,
+        "retrospective_peak_mean": "0.41398618"
+      },
+      "time_bins": [
+        {
+          "equal_task_mean": "0.51866115",
+          "equal_task_share": "0.16666667",
+          "event_pooled_mean": "0.50439656",
+          "events": 8,
+          "max_task_event_share": "0.25000000",
+          "max_task_events": 2,
+          "pooled_minus_equal": "-0.01426459",
+          "tasks": 6,
+          "weight_concentration_equivalent_tasks": "5.33333333"
+        },
+        {
+          "equal_task_mean": "0.22253837",
+          "equal_task_share": "0.02380952",
+          "event_pooled_mean": "0.25781752",
+          "events": 48,
+          "max_task_event_share": "0.06250000",
+          "max_task_events": 3,
+          "pooled_minus_equal": "0.03527914",
+          "tasks": 42,
+          "weight_concentration_equivalent_tasks": "37.16129032"
+        },
+        {
+          "equal_task_mean": "0.23002866",
+          "equal_task_share": "0.02500000",
+          "event_pooled_mean": "0.23002866",
+          "events": 40,
+          "max_task_event_share": "0.02500000",
+          "max_task_events": 1,
+          "pooled_minus_equal": "0.00000000",
+          "tasks": 40,
+          "weight_concentration_equivalent_tasks": "40.00000000"
+        },
+        {
+          "equal_task_mean": "0.29622820",
+          "equal_task_share": "0.02380952",
+          "event_pooled_mean": "0.30014821",
+          "events": 43,
+          "max_task_event_share": "0.04651163",
+          "max_task_events": 2,
+          "pooled_minus_equal": "0.00392001",
+          "tasks": 42,
+          "weight_concentration_equivalent_tasks": "41.08888889"
+        },
+        {
+          "equal_task_mean": "0.30570145",
+          "equal_task_share": "0.02500000",
+          "event_pooled_mean": "0.30464990",
+          "events": 46,
+          "max_task_event_share": "0.04347826",
+          "max_task_events": 2,
+          "pooled_minus_equal": "-0.00105156",
+          "tasks": 40,
+          "weight_concentration_equivalent_tasks": "36.48275862"
+        },
+        {
+          "equal_task_mean": "0.33637548",
+          "equal_task_share": "0.02500000",
+          "event_pooled_mean": "0.45958138",
+          "events": 102,
+          "max_task_event_share": "0.10784314",
+          "max_task_events": 11,
+          "pooled_minus_equal": "0.12320590",
+          "tasks": 40,
+          "weight_concentration_equivalent_tasks": "22.91629956"
+        }
+      ]
+    },
+    {
+      "all_checkpoint_events": {
+        "equal_task_mean": "0.48917496",
+        "equal_task_share": "0.02439024",
+        "event_pooled_mean": "0.42771886",
+        "events": 593,
+        "max_task_event_share": "0.08263069",
+        "max_task_events": 49,
+        "pooled_minus_equal": "-0.06145611",
+        "tasks": 41,
+        "weight_concentration_equivalent_tasks": "23.96245315"
+      },
+      "cohort_counts": {
+        "beyond_180_excluded": 5,
+        "disqualified": 4,
+        "final_result": 42,
+        "outside_recorded_duration_excluded": 10,
+        "policy_blocked": 1,
+        "reconstruction_excluded": 30,
+        "without_eligible_checkpoint": 1
+      },
+      "configuration": "terminus-2__gpt-5.6-sol-3h",
+      "peak_vs_final": {
+        "final_eq_1": 6,
+        "final_ge_0.95": 9,
+        "final_mean": "0.52963763",
+        "gap_gt_0.01": 10,
+        "gap_gt_0.05": 6,
+        "mean_peak_gap": "0.05689655",
+        "paired_tasks": 41,
+        "peak_eq_1": 8,
+        "peak_ge_0.95": 10,
+        "retrospective_peak_mean": "0.58653419"
+      },
+      "time_bins": [
+        {
+          "equal_task_mean": "0.40177371",
+          "equal_task_share": "0.03846154",
+          "event_pooled_mean": "0.44705663",
+          "events": 47,
+          "max_task_event_share": "0.10638298",
+          "max_task_events": 5,
+          "pooled_minus_equal": "0.04528293",
+          "tasks": 26,
+          "weight_concentration_equivalent_tasks": "20.64485981"
+        },
+        {
+          "equal_task_mean": "0.46290787",
+          "equal_task_share": "0.02500000",
+          "event_pooled_mean": "0.46139899",
+          "events": 64,
+          "max_task_event_share": "0.06250000",
+          "max_task_events": 4,
+          "pooled_minus_equal": "-0.00150888",
+          "tasks": 40,
+          "weight_concentration_equivalent_tasks": "32.50793651"
+        },
+        {
+          "equal_task_mean": "0.45251968",
+          "equal_task_share": "0.02857143",
+          "event_pooled_mean": "0.46926532",
+          "events": 54,
+          "max_task_event_share": "0.07407407",
+          "max_task_events": 4,
+          "pooled_minus_equal": "0.01674564",
+          "tasks": 35,
+          "weight_concentration_equivalent_tasks": "27.00000000"
+        },
+        {
+          "equal_task_mean": "0.48356094",
+          "equal_task_share": "0.02777778",
+          "event_pooled_mean": "0.49786759",
+          "events": 74,
+          "max_task_event_share": "0.10810811",
+          "max_task_events": 8,
+          "pooled_minus_equal": "0.01430665",
+          "tasks": 36,
+          "weight_concentration_equivalent_tasks": "18.25333333"
+        },
+        {
+          "equal_task_mean": "0.45037048",
+          "equal_task_share": "0.02857143",
+          "event_pooled_mean": "0.37167425",
+          "events": 86,
+          "max_task_event_share": "0.13953488",
+          "max_task_events": 12,
+          "pooled_minus_equal": "-0.07869623",
+          "tasks": 35,
+          "weight_concentration_equivalent_tasks": "17.77884615"
+        },
+        {
+          "equal_task_mean": "0.45056642",
+          "equal_task_share": "0.03030303",
+          "event_pooled_mean": "0.40652824",
+          "events": 268,
+          "max_task_event_share": "0.09328358",
+          "max_task_events": 25,
+          "pooled_minus_equal": "-0.04403818",
+          "tasks": 33,
+          "weight_concentration_equivalent_tasks": "19.42239048"
+        }
+      ]
+    },
+    {
+      "all_checkpoint_events": {
+        "equal_task_mean": "0.50389860",
+        "equal_task_share": "0.02272727",
+        "event_pooled_mean": "0.47222525",
+        "events": 1078,
+        "max_task_event_share": "0.08256030",
+        "max_task_events": 89,
+        "pooled_minus_equal": "-0.03167334",
+        "tasks": 44,
+        "weight_concentration_equivalent_tasks": "25.75312472"
+      },
+      "cohort_counts": {
+        "beyond_180_excluded": 4,
+        "final_result": 46,
+        "outside_recorded_duration_excluded": 9,
+        "policy_blocked": 1,
+        "reconstruction_excluded": 30,
+        "without_eligible_checkpoint": 2
+      },
+      "configuration": "terminus-2__gpt-6-astra-3h",
+      "peak_vs_final": {
+        "final_eq_1": 7,
+        "final_ge_0.95": 11,
+        "final_mean": "0.53510284",
+        "gap_gt_0.01": 14,
+        "gap_gt_0.05": 9,
+        "mean_peak_gap": "0.05211874",
+        "paired_tasks": 44,
+        "peak_eq_1": 7,
+        "peak_ge_0.95": 12,
+        "retrospective_peak_mean": "0.58722158"
+      },
+      "time_bins": [
+        {
+          "equal_task_mean": "0.45878409",
+          "equal_task_share": "0.02777778",
+          "event_pooled_mean": "0.47167753",
+          "events": 138,
+          "max_task_event_share": "0.07971014",
+          "max_task_events": 11,
+          "pooled_minus_equal": "0.01289344",
+          "tasks": 36,
+          "weight_concentration_equivalent_tasks": "25.73513514"
+        },
+        {
+          "equal_task_mean": "0.45073912",
+          "equal_task_share": "0.02500000",
+          "event_pooled_mean": "0.44310194",
+          "events": 199,
+          "max_task_event_share": "0.12562814",
+          "max_task_events": 25,
+          "pooled_minus_equal": "-0.00763718",
+          "tasks": 40,
+          "weight_concentration_equivalent_tasks": "21.09802877"
+        },
+        {
+          "equal_task_mean": "0.47051253",
+          "equal_task_share": "0.02564103",
+          "event_pooled_mean": "0.43950298",
+          "events": 193,
+          "max_task_event_share": "0.11917098",
+          "max_task_events": 23,
+          "pooled_minus_equal": "-0.03100955",
+          "tasks": 39,
+          "weight_concentration_equivalent_tasks": "20.27708220"
+        },
+        {
+          "equal_task_mean": "0.46538315",
+          "equal_task_share": "0.02702703",
+          "event_pooled_mean": "0.48822715",
+          "events": 169,
+          "max_task_event_share": "0.10059172",
+          "max_task_events": 17,
+          "pooled_minus_equal": "0.02284401",
+          "tasks": 37,
+          "weight_concentration_equivalent_tasks": "20.92380952"
+        },
+        {
+          "equal_task_mean": "0.42372448",
+          "equal_task_share": "0.02777778",
+          "event_pooled_mean": "0.51238186",
+          "events": 170,
+          "max_task_event_share": "0.10000000",
+          "max_task_events": 17,
+          "pooled_minus_equal": "0.08865738",
+          "tasks": 36,
+          "weight_concentration_equivalent_tasks": "20.06944444"
+        },
+        {
+          "equal_task_mean": "0.43159189",
+          "equal_task_share": "0.02777778",
+          "event_pooled_mean": "0.48493137",
+          "events": 209,
+          "max_task_event_share": "0.08133971",
+          "max_task_events": 17,
+          "pooled_minus_equal": "0.05333948",
+          "tasks": 36,
+          "weight_concentration_equivalent_tasks": "23.32140950"
+        }
+      ]
+    },
+    {
+      "all_checkpoint_events": {
+        "equal_task_mean": "0.39421965",
+        "equal_task_share": "0.02380952",
+        "event_pooled_mean": "0.32051629",
+        "events": 579,
+        "max_task_event_share": "0.35233161",
+        "max_task_events": 204,
+        "pooled_minus_equal": "-0.07370337",
+        "tasks": 42,
+        "weight_concentration_equivalent_tasks": "7.22954001"
+      },
+      "cohort_counts": {
+        "beyond_180_excluded": 1,
+        "disqualified": 4,
+        "final_result": 43,
+        "outside_recorded_duration_excluded": 9,
+        "reconstruction_excluded": 30,
+        "without_eligible_checkpoint": 1
+      },
+      "configuration": "terminus-2__grok-4.6-3h",
+      "peak_vs_final": {
+        "final_eq_1": 2,
+        "final_ge_0.95": 8,
+        "final_mean": "0.48376438",
+        "gap_gt_0.01": 6,
+        "gap_gt_0.05": 3,
+        "mean_peak_gap": "0.03389502",
+        "paired_tasks": 42,
+        "peak_eq_1": 3,
+        "peak_ge_0.95": 9,
+        "retrospective_peak_mean": "0.51765940"
+      },
+      "time_bins": [
+        {
+          "equal_task_mean": "0.27591621",
+          "equal_task_share": "0.14285714",
+          "event_pooled_mean": "0.02799150",
+          "events": 69,
+          "max_task_event_share": "0.91304348",
+          "max_task_events": 63,
+          "pooled_minus_equal": "-0.24792471",
+          "tasks": 7,
+          "weight_concentration_equivalent_tasks": "1.19773585"
+        },
+        {
+          "equal_task_mean": "0.22994574",
+          "equal_task_share": "0.02380952",
+          "event_pooled_mean": "0.16094697",
+          "events": 89,
+          "max_task_event_share": "0.44943820",
+          "max_task_events": 40,
+          "pooled_minus_equal": "-0.06899877",
+          "tasks": 42,
+          "weight_concentration_equivalent_tasks": "4.75735736"
+        },
+        {
+          "equal_task_mean": "0.33116105",
+          "equal_task_share": "0.02564103",
+          "event_pooled_mean": "0.18626176",
+          "events": 81,
+          "max_task_event_share": "0.46913580",
+          "max_task_events": 38,
+          "pooled_minus_equal": "-0.14489930",
+          "tasks": 39,
+          "weight_concentration_equivalent_tasks": "4.38276553"
+        },
+        {
+          "equal_task_mean": "0.37357642",
+          "equal_task_share": "0.02500000",
+          "event_pooled_mean": "0.25585440",
+          "events": 78,
+          "max_task_event_share": "0.32051282",
+          "max_task_events": 25,
+          "pooled_minus_equal": "-0.11772202",
+          "tasks": 40,
+          "weight_concentration_equivalent_tasks": "8.54494382"
+        },
+        {
+          "equal_task_mean": "0.44101190",
+          "equal_task_share": "0.02500000",
+          "event_pooled_mean": "0.41325593",
+          "events": 85,
+          "max_task_event_share": "0.25882353",
+          "max_task_events": 22,
+          "pooled_minus_equal": "-0.02775597",
+          "tasks": 40,
+          "weight_concentration_equivalent_tasks": "11.82487725"
+        },
+        {
+          "equal_task_mean": "0.47624216",
+          "equal_task_share": "0.02631579",
+          "event_pooled_mean": "0.56018438",
+          "events": 177,
+          "max_task_event_share": "0.12994350",
+          "max_task_events": 23,
+          "pooled_minus_equal": "0.08394222",
+          "tasks": 38,
+          "weight_concentration_equivalent_tasks": "17.61045531"
+        }
+      ]
+    },
+    {
+      "all_checkpoint_events": {
+        "equal_task_mean": "0.30776141",
+        "equal_task_share": "0.02127660",
+        "event_pooled_mean": "0.36121548",
+        "events": 324,
+        "max_task_event_share": "0.08950617",
+        "max_task_events": 29,
+        "pooled_minus_equal": "0.05345407",
+        "tasks": 47,
+        "weight_concentration_equivalent_tasks": "30.85714286"
+      },
+      "cohort_counts": {
+        "final_result": 47,
+        "outside_recorded_duration_excluded": 4,
+        "reconstruction_excluded": 30
+      },
+      "configuration": "terminus-2__hunyuan-hy4-3h",
+      "peak_vs_final": {
+        "final_eq_1": 5,
+        "final_ge_0.95": 6,
+        "final_mean": "0.43101747",
+        "gap_gt_0.01": 3,
+        "gap_gt_0.05": 2,
+        "mean_peak_gap": "0.00441997",
+        "paired_tasks": 47,
+        "peak_eq_1": 5,
+        "peak_ge_0.95": 6,
+        "retrospective_peak_mean": "0.43543744"
+      },
+      "time_bins": [
+        {
+          "equal_task_mean": "0.46989421",
+          "equal_task_share": "0.50000000",
+          "event_pooled_mean": "0.46989421",
+          "events": 2,
+          "max_task_event_share": "0.50000000",
+          "max_task_events": 1,
+          "pooled_minus_equal": "0.00000000",
+          "tasks": 2,
+          "weight_concentration_equivalent_tasks": "2.00000000"
+        },
+        {
+          "equal_task_mean": "0.20052953",
+          "equal_task_share": "0.02127660",
+          "event_pooled_mean": "0.22794049",
+          "events": 52,
+          "max_task_event_share": "0.05769231",
+          "max_task_events": 3,
+          "pooled_minus_equal": "0.02741096",
+          "tasks": 47,
+          "weight_concentration_equivalent_tasks": "42.25000000"
+        },
+        {
+          "equal_task_mean": "0.24310901",
+          "equal_task_share": "0.02325581",
+          "event_pooled_mean": "0.32796676",
+          "events": 54,
+          "max_task_event_share": "0.14814815",
+          "max_task_events": 8,
+          "pooled_minus_equal": "0.08485775",
+          "tasks": 43,
+          "weight_concentration_equivalent_tasks": "22.43076923"
+        },
+        {
+          "equal_task_mean": "0.25224139",
+          "equal_task_share": "0.02272727",
+          "event_pooled_mean": "0.31749938",
+          "events": 52,
+          "max_task_event_share": "0.07692308",
+          "max_task_events": 4,
+          "pooled_minus_equal": "0.06525799",
+          "tasks": 44,
+          "weight_concentration_equivalent_tasks": "32.97560976"
+        },
+        {
+          "equal_task_mean": "0.32773540",
+          "equal_task_share": "0.02439024",
+          "event_pooled_mean": "0.42541063",
+          "events": 55,
+          "max_task_event_share": "0.12727273",
+          "max_task_events": 7,
+          "pooled_minus_equal": "0.09767523",
+          "tasks": 41,
+          "weight_concentration_equivalent_tasks": "23.81889764"
+        },
+        {
+          "equal_task_mean": "0.34225002",
+          "equal_task_share": "0.02325581",
+          "event_pooled_mean": "0.42773729",
+          "events": 109,
+          "max_task_event_share": "0.11926606",
+          "max_task_events": 13,
+          "pooled_minus_equal": "0.08548727",
+          "tasks": 43,
+          "weight_concentration_equivalent_tasks": "18.65149137"
+        }
+      ]
+    },
+    {
+      "all_checkpoint_events": {
+        "equal_task_mean": "0.25441462",
+        "equal_task_share": "0.02127660",
+        "event_pooled_mean": "0.34678079",
+        "events": 834,
+        "max_task_event_share": "0.09832134",
+        "max_task_events": 82,
+        "pooled_minus_equal": "0.09236617",
+        "tasks": 47,
+        "weight_concentration_equivalent_tasks": "26.37079163"
+      },
+      "cohort_counts": {
+        "beyond_180_excluded": 4,
+        "final_result": 47,
+        "outside_recorded_duration_excluded": 7,
+        "reconstruction_excluded": 30
+      },
+      "configuration": "terminus-2__kimi-k2.6-3h",
+      "peak_vs_final": {
+        "final_eq_1": 1,
+        "final_ge_0.95": 1,
+        "final_mean": "0.30289864",
+        "gap_gt_0.01": 14,
+        "gap_gt_0.05": 7,
+        "mean_peak_gap": "0.04071100",
+        "paired_tasks": 47,
+        "peak_eq_1": 1,
+        "peak_ge_0.95": 1,
+        "retrospective_peak_mean": "0.34360964"
+      },
+      "time_bins": [
+        {
+          "equal_task_mean": "0.28716382",
+          "equal_task_share": "0.09090909",
+          "event_pooled_mean": "0.33532939",
+          "events": 15,
+          "max_task_event_share": "0.20000000",
+          "max_task_events": 3,
+          "pooled_minus_equal": "0.04816558",
+          "tasks": 11,
+          "weight_concentration_equivalent_tasks": "9.00000000"
+        },
+        {
+          "equal_task_mean": "0.21437993",
+          "equal_task_share": "0.02173913",
+          "event_pooled_mean": "0.29410121",
+          "events": 70,
+          "max_task_event_share": "0.07142857",
+          "max_task_events": 5,
+          "pooled_minus_equal": "0.07972128",
+          "tasks": 46,
+          "weight_concentration_equivalent_tasks": "33.10810811"
+        },
+        {
+          "equal_task_mean": "0.23167937",
+          "equal_task_share": "0.02127660",
+          "event_pooled_mean": "0.27156425",
+          "events": 90,
+          "max_task_event_share": "0.06666667",
+          "max_task_events": 6,
+          "pooled_minus_equal": "0.03988488",
+          "tasks": 47,
+          "weight_concentration_equivalent_tasks": "32.66129032"
+        },
+        {
+          "equal_task_mean": "0.26549624",
+          "equal_task_share": "0.02127660",
+          "event_pooled_mean": "0.41680045",
+          "events": 173,
+          "max_task_event_share": "0.15606936",
+          "max_task_events": 27,
+          "pooled_minus_equal": "0.15130421",
+          "tasks": 47,
+          "weight_concentration_equivalent_tasks": "18.28283445"
+        },
+        {
+          "equal_task_mean": "0.25805673",
+          "equal_task_share": "0.02222222",
+          "event_pooled_mean": "0.34740817",
+          "events": 206,
+          "max_task_event_share": "0.09223301",
+          "max_task_events": 19,
+          "pooled_minus_equal": "0.08935144",
+          "tasks": 45,
+          "weight_concentration_equivalent_tasks": "22.88888889"
+        },
+        {
+          "equal_task_mean": "0.26950976",
+          "equal_task_share": "0.02173913",
+          "event_pooled_mean": "0.34101718",
+          "events": 280,
+          "max_task_event_share": "0.08571429",
+          "max_task_events": 24,
+          "pooled_minus_equal": "0.07150742",
+          "tasks": 46,
+          "weight_concentration_equivalent_tasks": "24.36295836"
+        }
+      ]
+    },
+    {
+      "all_checkpoint_events": {
+        "equal_task_mean": "0.41525154",
+        "equal_task_share": "0.02500000",
+        "event_pooled_mean": "0.47092317",
+        "events": 871,
+        "max_task_event_share": "0.10218140",
+        "max_task_events": 89,
+        "pooled_minus_equal": "0.05567163",
+        "tasks": 40,
+        "weight_concentration_equivalent_tasks": "21.84333880"
+      },
+      "cohort_counts": {
+        "beyond_180_excluded": 6,
+        "disqualified": 7,
+        "final_result": 40,
+        "outside_recorded_duration_excluded": 7,
+        "reconstruction_excluded": 30
+      },
+      "configuration": "terminus-2__kimi-k3-3h",
+      "peak_vs_final": {
+        "final_eq_1": 3,
+        "final_ge_0.95": 8,
+        "final_mean": "0.44690865",
+        "gap_gt_0.01": 11,
+        "gap_gt_0.05": 8,
+        "mean_peak_gap": "0.04910005",
+        "paired_tasks": 40,
+        "peak_eq_1": 3,
+        "peak_ge_0.95": 8,
+        "retrospective_peak_mean": "0.49600870"
+      },
+      "time_bins": [
+        {
+          "equal_task_mean": "0.29300884",
+          "equal_task_share": "0.06666667",
+          "event_pooled_mean": "0.44856804",
+          "events": 31,
+          "max_task_event_share": "0.35483871",
+          "max_task_events": 11,
+          "pooled_minus_equal": "0.15555919",
+          "tasks": 15,
+          "weight_concentration_equivalent_tasks": "6.28104575"
+        },
+        {
+          "equal_task_mean": "0.32001354",
+          "equal_task_share": "0.02564103",
+          "event_pooled_mean": "0.42622155",
+          "events": 86,
+          "max_task_event_share": "0.16279070",
+          "max_task_events": 14,
+          "pooled_minus_equal": "0.10620801",
+          "tasks": 39,
+          "weight_concentration_equivalent_tasks": "17.52606635"
+        },
+        {
+          "equal_task_mean": "0.31032008",
+          "equal_task_share": "0.02777778",
+          "event_pooled_mean": "0.40643122",
+          "events": 97,
+          "max_task_event_share": "0.14432990",
+          "max_task_events": 14,
+          "pooled_minus_equal": "0.09611115",
+          "tasks": 36,
+          "weight_concentration_equivalent_tasks": "17.78638941"
+        },
+        {
+          "equal_task_mean": "0.37683970",
+          "equal_task_share": "0.02631579",
+          "event_pooled_mean": "0.45716919",
+          "events": 131,
+          "max_task_event_share": "0.16030534",
+          "max_task_events": 21,
+          "pooled_minus_equal": "0.08032950",
+          "tasks": 38,
+          "weight_concentration_equivalent_tasks": "17.10967099"
+        },
+        {
+          "equal_task_mean": "0.38401276",
+          "equal_task_share": "0.02777778",
+          "event_pooled_mean": "0.49972972",
+          "events": 182,
+          "max_task_event_share": "0.14285714",
+          "max_task_events": 26,
+          "pooled_minus_equal": "0.11571696",
+          "tasks": 36,
+          "weight_concentration_equivalent_tasks": "17.25208333"
+        },
+        {
+          "equal_task_mean": "0.41785393",
+          "equal_task_share": "0.02702703",
+          "event_pooled_mean": "0.49229539",
+          "events": 344,
+          "max_task_event_share": "0.08139535",
+          "max_task_events": 28,
+          "pooled_minus_equal": "0.07444147",
+          "tasks": 37,
+          "weight_concentration_equivalent_tasks": "22.84478764"
+        }
+      ]
+    },
+    {
+      "all_checkpoint_events": {
+        "equal_task_mean": "0.32351385",
+        "equal_task_share": "0.02173913",
+        "event_pooled_mean": "0.37915926",
+        "events": 1901,
+        "max_task_event_share": "0.09679116",
+        "max_task_events": 184,
+        "pooled_minus_equal": "0.05564541",
+        "tasks": 46,
+        "weight_concentration_equivalent_tasks": "20.69724461"
+      },
+      "cohort_counts": {
+        "beyond_180_excluded": 6,
+        "disqualified": 1,
+        "final_result": 46,
+        "outside_recorded_duration_excluded": 7,
+        "reconstruction_excluded": 30
+      },
+      "configuration": "terminus-2__minimax-m3-3h",
+      "peak_vs_final": {
+        "final_eq_1": 1,
+        "final_ge_0.95": 1,
+        "final_mean": "0.35884711",
+        "gap_gt_0.01": 10,
+        "gap_gt_0.05": 8,
+        "mean_peak_gap": "0.03143602",
+        "paired_tasks": 46,
+        "peak_eq_1": 1,
+        "peak_ge_0.95": 2,
+        "retrospective_peak_mean": "0.39028313"
+      },
+      "time_bins": [
+        {
+          "equal_task_mean": "0.21666029",
+          "equal_task_share": "0.09090909",
+          "event_pooled_mean": "0.66955296",
+          "events": 41,
+          "max_task_event_share": "0.70731707",
+          "max_task_events": 29,
+          "pooled_minus_equal": "0.45289267",
+          "tasks": 11,
+          "weight_concentration_equivalent_tasks": "1.96149358"
+        },
+        {
+          "equal_task_mean": "0.26439715",
+          "equal_task_share": "0.02173913",
+          "event_pooled_mean": "0.49687860",
+          "events": 144,
+          "max_task_event_share": "0.27777778",
+          "max_task_events": 40,
+          "pooled_minus_equal": "0.23248145",
+          "tasks": 46,
+          "weight_concentration_equivalent_tasks": "8.28776978"
+        },
+        {
+          "equal_task_mean": "0.33337963",
+          "equal_task_share": "0.02222222",
+          "event_pooled_mean": "0.39754723",
+          "events": 268,
+          "max_task_event_share": "0.14552239",
+          "max_task_events": 39,
+          "pooled_minus_equal": "0.06416760",
+          "tasks": 45,
+          "weight_concentration_equivalent_tasks": "12.28600753"
+        },
+        {
+          "equal_task_mean": "0.31570974",
+          "equal_task_share": "0.02222222",
+          "event_pooled_mean": "0.35830862",
+          "events": 440,
+          "max_task_event_share": "0.08636364",
+          "max_task_events": 38,
+          "pooled_minus_equal": "0.04259888",
+          "tasks": 45,
+          "weight_concentration_equivalent_tasks": "17.87296898"
+        },
+        {
+          "equal_task_mean": "0.32182210",
+          "equal_task_share": "0.02222222",
+          "event_pooled_mean": "0.34463357",
+          "events": 500,
+          "max_task_event_share": "0.07600000",
+          "max_task_events": 38,
+          "pooled_minus_equal": "0.02281147",
+          "tasks": 45,
+          "weight_concentration_equivalent_tasks": "20.88554720"
+        },
+        {
+          "equal_task_mean": "0.32780608",
+          "equal_task_share": "0.02325581",
+          "event_pooled_mean": "0.36469357",
+          "events": 508,
+          "max_task_event_share": "0.07086614",
+          "max_task_events": 36,
+          "pooled_minus_equal": "0.03688748",
+          "tasks": 43,
+          "weight_concentration_equivalent_tasks": "24.14520958"
+        }
+      ]
+    },
+    {
+      "all_checkpoint_events": {
+        "equal_task_mean": "0.32585096",
+        "equal_task_share": "0.02222222",
+        "event_pooled_mean": "0.35675786",
+        "events": 452,
+        "max_task_event_share": "0.06637168",
+        "max_task_events": 30,
+        "pooled_minus_equal": "0.03090690",
+        "tasks": 45,
+        "weight_concentration_equivalent_tasks": "31.88264669"
+      },
+      "cohort_counts": {
+        "beyond_180_excluded": 2,
+        "disqualified": 2,
+        "final_result": 45,
+        "outside_recorded_duration_excluded": 6,
+        "reconstruction_excluded": 30
+      },
+      "configuration": "terminus-2__qwen-3.8-max-3h",
+      "peak_vs_final": {
+        "final_eq_1": 1,
+        "final_ge_0.95": 6,
+        "final_mean": "0.41207636",
+        "gap_gt_0.01": 7,
+        "gap_gt_0.05": 5,
+        "mean_peak_gap": "0.04501537",
+        "paired_tasks": 45,
+        "peak_eq_1": 1,
+        "peak_ge_0.95": 7,
+        "retrospective_peak_mean": "0.45709172"
+      },
+      "time_bins": [
+        {
+          "equal_task_mean": "0.89210000",
+          "equal_task_share": "1.00000000",
+          "event_pooled_mean": "0.89210000",
+          "events": 1,
+          "max_task_event_share": "1.00000000",
+          "max_task_events": 1,
+          "pooled_minus_equal": "0.00000000",
+          "tasks": 1,
+          "weight_concentration_equivalent_tasks": "1.00000000"
+        },
+        {
+          "equal_task_mean": "0.19273079",
+          "equal_task_share": "0.02222222",
+          "event_pooled_mean": "0.24261559",
+          "events": 62,
+          "max_task_event_share": "0.06451613",
+          "max_task_events": 4,
+          "pooled_minus_equal": "0.04988479",
+          "tasks": 45,
+          "weight_concentration_equivalent_tasks": "34.32142857"
+        },
+        {
+          "equal_task_mean": "0.25122258",
+          "equal_task_share": "0.02380952",
+          "event_pooled_mean": "0.26738439",
+          "events": 66,
+          "max_task_event_share": "0.06060606",
+          "max_task_events": 4,
+          "pooled_minus_equal": "0.01616181",
+          "tasks": 42,
+          "weight_concentration_equivalent_tasks": "31.11428571"
+        },
+        {
+          "equal_task_mean": "0.30913869",
+          "equal_task_share": "0.02272727",
+          "event_pooled_mean": "0.30097924",
+          "events": 79,
+          "max_task_event_share": "0.07594937",
+          "max_task_events": 6,
+          "pooled_minus_equal": "-0.00815945",
+          "tasks": 44,
+          "weight_concentration_equivalent_tasks": "30.44390244"
+        },
+        {
+          "equal_task_mean": "0.31995717",
+          "equal_task_share": "0.02325581",
+          "event_pooled_mean": "0.35166033",
+          "events": 83,
+          "max_task_event_share": "0.07228916",
+          "max_task_events": 6,
+          "pooled_minus_equal": "0.03170316",
+          "tasks": 43,
+          "weight_concentration_equivalent_tasks": "27.44621514"
+        },
+        {
+          "equal_task_mean": "0.38644381",
+          "equal_task_share": "0.02325581",
+          "event_pooled_mean": "0.46402328",
+          "events": 161,
+          "max_task_event_share": "0.13043478",
+          "max_task_events": 21,
+          "pooled_minus_equal": "0.07757947",
+          "tasks": 43,
+          "weight_concentration_equivalent_tasks": "22.09803922"
+        }
+      ]
+    }
+  ],
+  "schema": "lhtb-checkpoint-weight-audit.v1",
+  "scope": "15 paper 3h configurations, 47 released-workflow tasks; result.json final only; 0<=checkpoint time<=min(recorded duration,180)",
+  "source_manifest_sha256": "b786fa06bf07435da6ad19d041e0bd5f43baacfc709ffb704c4d5d24f4d59802",
+  "time_bin_definition": "[0,30), [30,60), [60,90), [90,120), [120,150), [150,180]"
+}

@@ -1,0 +1,114 @@
+[
+  {
+    "name": "terminus-2__deepseek-v4-flash-3h.json",
+    "path": "submissions/longer-horizon-terminal-bench-2.0/candidate-77/terminus-2__deepseek-v4-flash-3h/scores.json",
+    "bytes": 73333,
+    "git_blob": "3ba784941267c83f938f86f31882a13f507466de",
+    "sha256": "fb7cb33d0a30dde474200bea4d7aff4eca91b0808db465de679f53c5123cf12c"
+  },
+  {
+    "name": "terminus-2__deepseek-v4-pro-3h.json",
+    "path": "submissions/longer-horizon-terminal-bench-2.0/candidate-77/terminus-2__deepseek-v4-pro-3h/scores.json",
+    "bytes": 111465,
+    "git_blob": "2e3477b456d804dd8ced305ba8c0c69894b41144",
+    "sha256": "621b9c758412a938f8eae7316b5112ab19f350e14d947149e34310a703274cbe"
+  },
+  {
+    "name": "terminus-2__doubao-seed-2.1-pro-3h.json",
+    "path": "submissions/longer-horizon-terminal-bench-2.0/candidate-77/terminus-2__doubao-seed-2.1-pro-3h/scores.json",
+    "bytes": 107367,
+    "git_blob": "50d3ecd4b8878e4de74517c882b8f96c649118cd",
+    "sha256": "c9bd11f05d20fc03a65375b9d0784d4604c5d63a9d4b7e1749346f27372bd13c"
+  },
+  {
+    "name": "terminus-2__gemini-3.1-pro-3h.json",
+    "path": "submissions/longer-horizon-terminal-bench-2.0/candidate-77/terminus-2__gemini-3.1-pro-3h/scores.json",
+    "bytes": 252049,
+    "git_blob": "0c83e4f327083b1f655a6db6e2a7580aa8f5ce5d",
+    "sha256": "240ad9218ef194009ed69a71467697e9e0e7d81672b9cd9dc822f596a6617254"
+  },
+  {
+    "name": "terminus-2__gemini-3.8-flash-3h.json",
+    "path": "submissions/longer-horizon-terminal-bench-2.0/candidate-77/terminus-2__gemini-3.8-flash-3h/scores.json",
+    "bytes": 59764,
+    "git_blob": "ce17d5ec2613087ad64967b2507f81d1d56f1ca0",
+    "sha256": "b54e50253b8ed9e7850f3cc32a31fdcb2ed88a00e1e2b6f4e4767ca454dec997"
+  },
+  {
+    "name": "terminus-2__glm-5.2-3h.json",
+    "path": "submissions/longer-horizon-terminal-bench-2.0/candidate-77/terminus-2__glm-5.2-3h/scores.json",
+    "bytes": 156047,
+    "git_blob": "f92f255f30aebe14fe8caaf5299ae0719d3d1b8d",
+    "sha256": "f484acbe0d507c44bceda79e064faef190774b385d54a7a901dacd8b0b8cc7a1"
+  },
+  {
+    "name": "terminus-2__glm-5.3-3h.json",
+    "path": "submissions/longer-horizon-terminal-bench-2.0/candidate-77/terminus-2__glm-5.3-3h/scores.json",
+    "bytes": 63602,
+    "git_blob": "bd929a5acbdd1386e8b2f4fab5986d1fa4c2419a",
+    "sha256": "e2e65871becc7c7e5e769eb2a4935d2f7a216f738756bcc77cd5a2233ee8e470"
+  },
+  {
+    "name": "terminus-2__gpt-5.6-sol-3h.json",
+    "path": "submissions/longer-horizon-terminal-bench-2.0/candidate-77/terminus-2__gpt-5.6-sol-3h/scores.json",
+    "bytes": 94196,
+    "git_blob": "7ccfa42220fcf123c62952a6c29340b9dda9194f",
+    "sha256": "f6f9b608638c6fe2cfd034fd670189351cc50d3c050212709a6bcf391ef91fda"
+  },
+  {
+    "name": "terminus-2__gpt-6-astra-3h.json",
+    "path": "submissions/longer-horizon-terminal-bench-2.0/candidate-77/terminus-2__gpt-6-astra-3h/scores.json",
+    "bytes": 117558,
+    "git_blob": "3b29b6523c9225b66a60b9d8c816b3ce6c22b17e",
+    "sha256": "0edc45015d86a9f8f9c919aec7006b1a853ef33e11b01ef90143591722012d49"
+  },
+  {
+    "name": "terminus-2__grok-4.6-3h.json",
+    "path": "submissions/longer-horizon-terminal-bench-2.0/candidate-77/terminus-2__grok-4.6-3h/scores.json",
+    "bytes": 82663,
+    "git_blob": "877118bab275f662363c5b88844de51f241daad7",
+    "sha256": "c43b3d19d87c4088f9239be195e9646267357cc572a91ef739e2752b1538ec91"
+  },
+  {
+    "name": "terminus-2__hunyuan-hy4-3h.json",
+    "path": "submissions/longer-horizon-terminal-bench-2.0/candidate-77/terminus-2__hunyuan-hy4-3h/scores.json",
+    "bytes": 72574,
+    "git_blob": "8f65709e699637258ffeb87b8d10a2709396e636",
+    "sha256": "e2bc4a9a83c9e93610a875c2c66221c4f5cc77e3d5a24fea963d2726707f5406"
+  },
+  {
+    "name": "terminus-2__kimi-k2.6-3h.json",
+    "path": "submissions/longer-horizon-terminal-bench-2.0/candidate-77/terminus-2__kimi-k2.6-3h/scores.json",
+    "bytes": 122420,
+    "git_blob": "7e5bb33b2a97c63bc7cf7145959eeca29b10557f",
+    "sha256": "5c3a017ea6012283c6fbe85c0e8eaa2fa8648ad2f11ce3b6f5ce97a9281d6671"
+  },
+  {
+    "name": "terminus-2__kimi-k3-3h.json",
+    "path": "submissions/longer-horizon-terminal-bench-2.0/candidate-77/terminus-2__kimi-k3-3h/scores.json",
+    "bytes": 171408,
+    "git_blob": "3be9f52d2782fa13aed5504582b0bfa1154a6100",
+    "sha256": "9050845d2489e09974d3bd6ee3324ae15de9d484ab7547529c5f0be793526ec8"
+  },
+  {
+    "name": "terminus-2__minimax-m3-3h.json",
+    "path": "submissions/longer-horizon-terminal-bench-2.0/candidate-77/terminus-2__minimax-m3-3h/scores.json",
+    "bytes": 304266,
+    "git_blob": "3dead17b624a3dce084273afe3b9a387a7bb8c23",
+    "sha256": "23673dd12dc5a891539dc6fb9b6ab4fb582e3b9449b40a469bd79fc04206bab4"
+  },
+  {
+    "name": "terminus-2__qwen-3.8-max-3h.json",
+    "path": "submissions/longer-horizon-terminal-bench-2.0/candidate-77/terminus-2__qwen-3.8-max-3h/scores.json",
+    "bytes": 74939,
+    "git_blob": "948bdcfcf42107f7c228ff447f53aec37347c7c4",
+    "sha256": "08afbd49293b5e26aece3ae037ee2593109babb237105aee4f16ff85d2754771"
+  },
+  {
+    "name": "hf-readme.md",
+    "path": "submissions/longer-horizon-terminal-bench-2.0/README.md",
+    "bytes": 30695,
+    "git_blob": "5e93ea0405af16abc355801434dc0750359adb5f",
+    "sha256": "2187997e58097084912cda676dfcf46c91ba9929c5807d62b494c020bb8859d1"
+  }
+]
