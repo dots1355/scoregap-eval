@@ -1,0 +1,816 @@
+{
+  "all_target_low_possible": 2907,
+  "assignment_list_sha256": "c95a181d681cba41c89659c191d29114c2bd5c5bf0509cd63a946fb3f4b17cf8",
+  "configurations": [
+    {
+      "configuration": "2026-05-01-anthropic-claude-opus-4-7-max-terminus-2",
+      "high": 60,
+      "low": 29
+    },
+    {
+      "configuration": "2026-05-01-gemini-gemini-3-pro-preview-high-gemini-cli",
+      "high": 58,
+      "low": 31
+    },
+    {
+      "configuration": "2026-05-01-gemini-gemini-3-pro-preview-high-terminus-2",
+      "high": 67,
+      "low": 22
+    },
+    {
+      "configuration": "2026-05-01-glm-5-1-max-claude-code",
+      "high": 50,
+      "low": 39
+    },
+    {
+      "configuration": "2026-05-01-openai-gpt-5-5-xhigh-codex",
+      "high": 75,
+      "low": 14
+    },
+    {
+      "configuration": "2026-05-01-openai-gpt-5-5-xhigh-terminus-2",
+      "high": 73,
+      "low": 16
+    },
+    {
+      "configuration": "2026-05-05-gemini-gemini-3-1-pro-preview-high-gemini-cli",
+      "high": 62,
+      "low": 27
+    },
+    {
+      "configuration": "2026-05-05-gemini-gemini-3-1-pro-preview-high-terminus-2",
+      "high": 63,
+      "low": 26
+    },
+    {
+      "configuration": "2026-06-05-anthropic-claude-fable-5-high-terminus-2",
+      "high": 73,
+      "low": 16
+    },
+    {
+      "configuration": "2026-06-07-anthropic-claude-fable-5-xhigh-claude-code",
+      "high": 76,
+      "low": 13
+    },
+    {
+      "configuration": "2026-07-09-anthropic-claude-opus-4-8-high-claude-code",
+      "high": 70,
+      "low": 19
+    },
+    {
+      "configuration": "2026-07-09-anthropic-claude-sonnet-5-high-claude-code",
+      "high": 74,
+      "low": 15
+    },
+    {
+      "configuration": "2026-07-09-cursor-grok-4-5-none-cursor-cli",
+      "high": 75,
+      "low": 14
+    },
+    {
+      "configuration": "2026-07-09-openai-muse-spark-1-1-xhigh-mini-swe-agent",
+      "high": 63,
+      "low": 26
+    },
+    {
+      "configuration": "2026-07-10-gpt-5-6-luna-max-codex",
+      "high": 62,
+      "low": 27
+    },
+    {
+      "configuration": "2026-07-10-gpt-5-6-sol-max-codex",
+      "high": 69,
+      "low": 20
+    },
+    {
+      "configuration": "2026-07-10-gpt-5-6-terra-max-codex",
+      "high": 69,
+      "low": 20
+    },
+    {
+      "configuration": "2026-07-11-openai-gpt-5-6-luna-max-codex",
+      "high": 70,
+      "low": 19
+    },
+    {
+      "configuration": "2026-07-11-openai-gpt-5-6-terra-max-codex",
+      "high": 74,
+      "low": 15
+    }
+  ],
+  "endpoint_histogram": [
+    {
+      "assignments": 153,
+      "lower": 0,
+      "upper": 13
+    },
+    {
+      "assignments": 272,
+      "lower": 0,
+      "upper": 14
+    },
+    {
+      "assignments": 210,
+      "lower": 0,
+      "upper": 15
+    },
+    {
+      "assignments": 156,
+      "lower": 0,
+      "upper": 16
+    },
+    {
+      "assignments": 110,
+      "lower": 0,
+      "upper": 19
+    },
+    {
+      "assignments": 72,
+      "lower": 0,
+      "upper": 20
+    },
+    {
+      "assignments": 21,
+      "lower": 0,
+      "upper": 22
+    },
+    {
+      "assignments": 30,
+      "lower": 0,
+      "upper": 26
+    },
+    {
+      "assignments": 12,
+      "lower": 0,
+      "upper": 27
+    },
+    {
+      "assignments": 1,
+      "lower": 0,
+      "upper": 29
+    },
+    {
+      "assignments": 34,
+      "lower": 1,
+      "upper": 14
+    },
+    {
+      "assignments": 62,
+      "lower": 1,
+      "upper": 15
+    },
+    {
+      "assignments": 54,
+      "lower": 1,
+      "upper": 16
+    },
+    {
+      "assignments": 38,
+      "lower": 1,
+      "upper": 20
+    },
+    {
+      "assignments": 18,
+      "lower": 1,
+      "upper": 27
+    },
+    {
+      "assignments": 34,
+      "lower": 2,
+      "upper": 15
+    },
+    {
+      "assignments": 62,
+      "lower": 2,
+      "upper": 16
+    },
+    {
+      "assignments": 15,
+      "lower": 2,
+      "upper": 22
+    },
+    {
+      "assignments": 5,
+      "lower": 2,
+      "upper": 29
+    },
+    {
+      "assignments": 1,
+      "lower": 2,
+      "upper": 31
+    },
+    {
+      "assignments": 34,
+      "lower": 3,
+      "upper": 16
+    },
+    {
+      "assignments": 46,
+      "lower": 3,
+      "upper": 19
+    },
+    {
+      "assignments": 19,
+      "lower": 3,
+      "upper": 22
+    },
+    {
+      "assignments": 9,
+      "lower": 3,
+      "upper": 29
+    },
+    {
+      "assignments": 54,
+      "lower": 4,
+      "upper": 19
+    },
+    {
+      "assignments": 46,
+      "lower": 4,
+      "upper": 20
+    },
+    {
+      "assignments": 12,
+      "lower": 4,
+      "upper": 26
+    },
+    {
+      "assignments": 5,
+      "lower": 4,
+      "upper": 31
+    },
+    {
+      "assignments": 62,
+      "lower": 5,
+      "upper": 19
+    },
+    {
+      "assignments": 54,
+      "lower": 5,
+      "upper": 20
+    },
+    {
+      "assignments": 12,
+      "lower": 5,
+      "upper": 27
+    },
+    {
+      "assignments": 9,
+      "lower": 5,
+      "upper": 31
+    },
+    {
+      "assignments": 34,
+      "lower": 6,
+      "upper": 19
+    },
+    {
+      "assignments": 62,
+      "lower": 6,
+      "upper": 20
+    },
+    {
+      "assignments": 23,
+      "lower": 6,
+      "upper": 22
+    },
+    {
+      "assignments": 30,
+      "lower": 6,
+      "upper": 26
+    },
+    {
+      "assignments": 34,
+      "lower": 7,
+      "upper": 20
+    },
+    {
+      "assignments": 27,
+      "lower": 7,
+      "upper": 22
+    },
+    {
+      "assignments": 38,
+      "lower": 7,
+      "upper": 26
+    },
+    {
+      "assignments": 30,
+      "lower": 7,
+      "upper": 27
+    },
+    {
+      "assignments": 6,
+      "lower": 7,
+      "upper": 29
+    },
+    {
+      "assignments": 31,
+      "lower": 8,
+      "upper": 22
+    },
+    {
+      "assignments": 38,
+      "lower": 8,
+      "upper": 27
+    },
+    {
+      "assignments": 17,
+      "lower": 9,
+      "upper": 22
+    },
+    {
+      "assignments": 15,
+      "lower": 9,
+      "upper": 29
+    },
+    {
+      "assignments": 6,
+      "lower": 9,
+      "upper": 31
+    },
+    {
+      "assignments": 46,
+      "lower": 10,
+      "upper": 26
+    },
+    {
+      "assignments": 19,
+      "lower": 10,
+      "upper": 29
+    },
+    {
+      "assignments": 1,
+      "lower": 10,
+      "upper": 39
+    },
+    {
+      "assignments": 54,
+      "lower": 11,
+      "upper": 26
+    },
+    {
+      "assignments": 46,
+      "lower": 11,
+      "upper": 27
+    },
+    {
+      "assignments": 15,
+      "lower": 11,
+      "upper": 31
+    },
+    {
+      "assignments": 62,
+      "lower": 12,
+      "upper": 26
+    },
+    {
+      "assignments": 54,
+      "lower": 12,
+      "upper": 27
+    },
+    {
+      "assignments": 19,
+      "lower": 12,
+      "upper": 31
+    },
+    {
+      "assignments": 5,
+      "lower": 12,
+      "upper": 39
+    },
+    {
+      "assignments": 34,
+      "lower": 13,
+      "upper": 26
+    },
+    {
+      "assignments": 62,
+      "lower": 13,
+      "upper": 27
+    },
+    {
+      "assignments": 23,
+      "lower": 13,
+      "upper": 29
+    },
+    {
+      "assignments": 9,
+      "lower": 13,
+      "upper": 39
+    },
+    {
+      "assignments": 34,
+      "lower": 14,
+      "upper": 27
+    },
+    {
+      "assignments": 27,
+      "lower": 14,
+      "upper": 29
+    },
+    {
+      "assignments": 31,
+      "lower": 15,
+      "upper": 29
+    },
+    {
+      "assignments": 23,
+      "lower": 15,
+      "upper": 31
+    },
+    {
+      "assignments": 17,
+      "lower": 16,
+      "upper": 29
+    },
+    {
+      "assignments": 27,
+      "lower": 16,
+      "upper": 31
+    },
+    {
+      "assignments": 31,
+      "lower": 17,
+      "upper": 31
+    },
+    {
+      "assignments": 6,
+      "lower": 17,
+      "upper": 39
+    },
+    {
+      "assignments": 17,
+      "lower": 18,
+      "upper": 31
+    },
+    {
+      "assignments": 15,
+      "lower": 19,
+      "upper": 39
+    },
+    {
+      "assignments": 19,
+      "lower": 20,
+      "upper": 39
+    },
+    {
+      "assignments": 23,
+      "lower": 23,
+      "upper": 39
+    },
+    {
+      "assignments": 27,
+      "lower": 24,
+      "upper": 39
+    },
+    {
+      "assignments": 31,
+      "lower": 25,
+      "upper": 39
+    },
+    {
+      "assignments": 17,
+      "lower": 26,
+      "upper": 39
+    }
+  ],
+  "examples": [
+    {
+      "comparators": [
+        "2026-05-01-glm-5-1-max-claude-code",
+        "2026-05-05-gemini-gemini-3-1-pro-preview-high-gemini-cli"
+      ],
+      "lower": 4,
+      "target": "2026-05-01-gemini-gemini-3-pro-preview-high-gemini-cli",
+      "upper": 31
+    },
+    {
+      "comparators": [
+        "2026-05-01-gemini-gemini-3-pro-preview-high-gemini-cli",
+        "2026-05-01-glm-5-1-max-claude-code"
+      ],
+      "lower": 0,
+      "target": "2026-05-05-gemini-gemini-3-1-pro-preview-high-gemini-cli",
+      "upper": 27
+    }
+  ],
+  "gate": "target at most 2/5 successes, either of two comparators at least 3/5",
+  "iid_sensitivity": [
+    {
+      "arbitrary_cross_model_dependence_lower": "0",
+      "arbitrary_cross_model_dependence_upper": "107/12500",
+      "comparator_high_probabilities": [
+        "107/12500"
+      ],
+      "comparators": 1,
+      "equal_p": "1/10",
+      "independent_confirmation_given_screened": "1326051/156250000",
+      "independent_gate_probability": "1326051/156250000",
+      "independent_two_batch_joint_probability": "1758411254601/24414062500000000",
+      "target_low_probability": "12393/12500"
+    },
+    {
+      "arbitrary_cross_model_dependence_lower": "0",
+      "arbitrary_cross_model_dependence_upper": "107/6250",
+      "comparator_high_probabilities": [
+        "107/12500",
+        "107/12500"
+      ],
+      "comparators": 2,
+      "equal_p": "1/10",
+      "independent_confirmation_given_screened": "33009387543/1953125000000",
+      "independent_gate_probability": "33009387543/1953125000000",
+      "independent_two_batch_joint_probability": "1089619665963963576849/3814697265625000000000000",
+      "target_low_probability": "12393/12500"
+    },
+    {
+      "arbitrary_cross_model_dependence_lower": "0",
+      "arbitrary_cross_model_dependence_upper": "107/2500",
+      "comparator_high_probabilities": [
+        "107/12500",
+        "107/12500",
+        "107/12500",
+        "107/12500",
+        "107/12500"
+      ],
+      "comparators": 5,
+      "equal_p": "1/10",
+      "independent_confirmation_given_screened": "159123841020098223923151/3814697265625000000000000",
+      "independent_gate_probability": "159123841020098223923151/3814697265625000000000000",
+      "independent_two_batch_joint_probability": "25320396780989494176263690490847119173553768801/14551915228366851806640625000000000000000000000000",
+      "target_low_probability": "12393/12500"
+    },
+    {
+      "arbitrary_cross_model_dependence_lower": "0",
+      "arbitrary_cross_model_dependence_upper": "53/512",
+      "comparator_high_probabilities": [
+        "53/512"
+      ],
+      "comparators": 1,
+      "equal_p": "1/4",
+      "independent_confirmation_given_screened": "24327/262144",
+      "independent_gate_probability": "24327/262144",
+      "independent_two_batch_joint_probability": "591802929/68719476736",
+      "target_low_probability": "459/512"
+    },
+    {
+      "arbitrary_cross_model_dependence_lower": "0",
+      "arbitrary_cross_model_dependence_upper": "53/256",
+      "comparator_high_probabilities": [
+        "53/512",
+        "53/512"
+      ],
+      "comparators": 2,
+      "equal_p": "1/4",
+      "independent_confirmation_given_screened": "23621517/134217728",
+      "independent_gate_probability": "23621517/134217728",
+      "independent_two_batch_joint_probability": "557976065381289/18014398509481984",
+      "target_low_probability": "459/512"
+    },
+    {
+      "arbitrary_cross_model_dependence_lower": "0",
+      "arbitrary_cross_model_dependence_upper": "265/512",
+      "comparator_high_probabilities": [
+        "53/512",
+        "53/512",
+        "53/512",
+        "53/512",
+        "53/512"
+      ],
+      "comparators": 5,
+      "equal_p": "1/4",
+      "independent_confirmation_given_screened": "6798238003522647/18014398509481984",
+      "independent_gate_probability": "6798238003522647/18014398509481984",
+      "independent_two_batch_joint_probability": "46216039952539585404381041886609/324518553658426726783156020576256",
+      "target_low_probability": "459/512"
+    },
+    {
+      "arbitrary_cross_model_dependence_lower": "0",
+      "arbitrary_cross_model_dependence_upper": "992/3125",
+      "comparator_high_probabilities": [
+        "992/3125"
+      ],
+      "comparators": 1,
+      "equal_p": "2/5",
+      "independent_confirmation_given_screened": "2115936/9765625",
+      "independent_gate_probability": "2115936/9765625",
+      "independent_two_batch_joint_probability": "4477185156096/95367431640625",
+      "target_low_probability": "2133/3125"
+    },
+    {
+      "arbitrary_cross_model_dependence_lower": "0",
+      "arbitrary_cross_model_dependence_upper": "1984/3125",
+      "comparator_high_probabilities": [
+        "992/3125",
+        "992/3125"
+      ],
+      "comparators": 2,
+      "equal_p": "2/5",
+      "independent_confirmation_given_screened": "11125591488/30517578125",
+      "independent_gate_probability": "11125591488/30517578125",
+      "independent_two_batch_joint_probability": "123778785957858054144/931322574615478515625",
+      "target_low_probability": "2133/3125"
+    },
+    {
+      "arbitrary_cross_model_dependence_lower": "0",
+      "arbitrary_cross_model_dependence_upper": "2133/3125",
+      "comparator_high_probabilities": [
+        "992/3125",
+        "992/3125",
+        "992/3125",
+        "992/3125",
+        "992/3125"
+      ],
+      "comparators": 5,
+      "equal_p": "2/5",
+      "independent_confirmation_given_screened": "541506475641829445856/931322574615478515625",
+      "independent_gate_probability": "541506475641829445856/931322574615478515625",
+      "independent_two_batch_joint_probability": "293229263162035226965316872767820035572736/867361737988403547205962240695953369140625",
+      "target_low_probability": "2133/3125"
+    },
+    {
+      "arbitrary_cross_model_dependence_lower": "0",
+      "arbitrary_cross_model_dependence_upper": "1/2",
+      "comparator_high_probabilities": [
+        "1/2"
+      ],
+      "comparators": 1,
+      "equal_p": "1/2",
+      "independent_confirmation_given_screened": "1/4",
+      "independent_gate_probability": "1/4",
+      "independent_two_batch_joint_probability": "1/16",
+      "target_low_probability": "1/2"
+    },
+    {
+      "arbitrary_cross_model_dependence_lower": "0",
+      "arbitrary_cross_model_dependence_upper": "1/2",
+      "comparator_high_probabilities": [
+        "1/2",
+        "1/2"
+      ],
+      "comparators": 2,
+      "equal_p": "1/2",
+      "independent_confirmation_given_screened": "3/8",
+      "independent_gate_probability": "3/8",
+      "independent_two_batch_joint_probability": "9/64",
+      "target_low_probability": "1/2"
+    },
+    {
+      "arbitrary_cross_model_dependence_lower": "0",
+      "arbitrary_cross_model_dependence_upper": "1/2",
+      "comparator_high_probabilities": [
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2",
+        "1/2"
+      ],
+      "comparators": 5,
+      "equal_p": "1/2",
+      "independent_confirmation_given_screened": "31/64",
+      "independent_gate_probability": "31/64",
+      "independent_two_batch_joint_probability": "961/4096",
+      "target_low_probability": "1/2"
+    },
+    {
+      "arbitrary_cross_model_dependence_lower": "0",
+      "arbitrary_cross_model_dependence_upper": "992/3125",
+      "comparator_high_probabilities": [
+        "2133/3125"
+      ],
+      "comparators": 1,
+      "equal_p": "3/5",
+      "independent_confirmation_given_screened": "2115936/9765625",
+      "independent_gate_probability": "2115936/9765625",
+      "independent_two_batch_joint_probability": "4477185156096/95367431640625",
+      "target_low_probability": "992/3125"
+    },
+    {
+      "arbitrary_cross_model_dependence_lower": "0",
+      "arbitrary_cross_model_dependence_upper": "992/3125",
+      "comparator_high_probabilities": [
+        "2133/3125",
+        "2133/3125"
+      ],
+      "comparators": 2,
+      "equal_p": "3/5",
+      "independent_confirmation_given_screened": "8711308512/30517578125",
+      "independent_gate_probability": "8711308512/30517578125",
+      "independent_two_batch_joint_probability": "75886895991243654144/931322574615478515625",
+      "target_low_probability": "992/3125"
+    },
+    {
+      "arbitrary_cross_model_dependence_lower": "0",
+      "arbitrary_cross_model_dependence_upper": "992/3125",
+      "comparator_high_probabilities": [
+        "2133/3125",
+        "2133/3125",
+        "2133/3125",
+        "2133/3125",
+        "2133/3125"
+      ],
+      "comparators": 5,
+      "equal_p": "3/5",
+      "independent_confirmation_given_screened": "294686088264693845856/931322574615478515625",
+      "independent_gate_probability": "294686088264693845856/931322574615478515625",
+      "independent_two_batch_joint_probability": "86839890616746931976022134690039888372736/867361737988403547205962240695953369140625",
+      "target_low_probability": "992/3125"
+    },
+    {
+      "arbitrary_cross_model_dependence_lower": "0",
+      "arbitrary_cross_model_dependence_upper": "53/512",
+      "comparator_high_probabilities": [
+        "459/512"
+      ],
+      "comparators": 1,
+      "equal_p": "3/4",
+      "independent_confirmation_given_screened": "24327/262144",
+      "independent_gate_probability": "24327/262144",
+      "independent_two_batch_joint_probability": "591802929/68719476736",
+      "target_low_probability": "53/512"
+    },
+    {
+      "arbitrary_cross_model_dependence_lower": "0",
+      "arbitrary_cross_model_dependence_upper": "53/512",
+      "comparator_high_probabilities": [
+        "459/512",
+        "459/512"
+      ],
+      "comparators": 2,
+      "equal_p": "3/4",
+      "independent_confirmation_given_screened": "13744755/134217728",
+      "independent_gate_probability": "13744755/134217728",
+      "independent_two_batch_joint_probability": "188918290010025/18014398509481984",
+      "target_low_probability": "53/512"
+    },
+    {
+      "arbitrary_cross_model_dependence_lower": "0",
+      "arbitrary_cross_model_dependence_upper": "53/512",
+      "comparator_high_probabilities": [
+        "459/512",
+        "459/512",
+        "459/512",
+        "459/512",
+        "459/512"
+      ],
+      "comparators": 5,
+      "equal_p": "3/4",
+      "independent_confirmation_given_screened": "1864749556346967/18014398509481984",
+      "independent_gate_probability": "1864749556346967/18014398509481984",
+      "independent_two_batch_joint_probability": "3477290907896210254513690099089/324518553658426726783156020576256",
+      "target_low_probability": "53/512"
+    },
+    {
+      "arbitrary_cross_model_dependence_lower": "0",
+      "arbitrary_cross_model_dependence_upper": "107/12500",
+      "comparator_high_probabilities": [
+        "12393/12500"
+      ],
+      "comparators": 1,
+      "equal_p": "9/10",
+      "independent_confirmation_given_screened": "1326051/156250000",
+      "independent_gate_probability": "1326051/156250000",
+      "independent_two_batch_joint_probability": "1758411254601/24414062500000000",
+      "target_low_probability": "107/12500"
+    },
+    {
+      "arbitrary_cross_model_dependence_lower": "0",
+      "arbitrary_cross_model_dependence_upper": "107/12500",
+      "comparator_high_probabilities": [
+        "12393/12500",
+        "12393/12500"
+      ],
+      "comparators": 2,
+      "equal_p": "9/10",
+      "independent_confirmation_given_screened": "16717524957/1953125000000",
+      "independent_gate_probability": "16717524957/1953125000000",
+      "independent_two_batch_joint_probability": "279475640687917851849/3814697265625000000000000",
+      "target_low_probability": "107/12500"
+    },
+    {
+      "arbitrary_cross_model_dependence_lower": "0",
+      "arbitrary_cross_model_dependence_upper": "107/12500",
+      "comparator_high_probabilities": [
+        "12393/12500",
+        "12393/12500",
+        "12393/12500",
+        "12393/12500",
+        "12393/12500"
+      ],
+      "comparators": 5,
+      "equal_p": "9/10",
+      "independent_confirmation_given_screened": "32653808592249269648151/3814697265625000000000000",
+      "independent_gate_probability": "32653808592249269648151/3814697265625000000000000",
+      "independent_two_batch_joint_probability": "1066271215579252229221098016784273323337718801/14551915228366851806640625000000000000000000000000",
+      "target_low_probability": "107/12500"
+    }
+  ],
+  "point_identified": 0,
+  "role_assignments": 2907,
+  "schema": "repeat-gate-sensitivity.v1",
+  "scope": "19 balanced archived configurations; one uneven-repeat configuration excluded; anonymous margins only",
+  "source_commit": "633333298dd708fea0a6077ec30f41f355ccad9d",
+  "source_sha256": "2d7c41b99fadc8957020cca5d6e8eb10bd19cd188460a2872ef44188da1927f1",
+  "zero_possible": 1037
+}
