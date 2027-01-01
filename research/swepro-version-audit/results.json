@@ -1,0 +1,225 @@
+{
+  "composition_v1_v2_hard": {
+    "repo": {
+      "NodeBB/NodeBB": [
+        44,
+        38,
+        1
+      ],
+      "ansible/ansible": [
+        96,
+        82,
+        8
+      ],
+      "element-hq/element-web": [
+        56,
+        52,
+        4
+      ],
+      "flipt-io/flipt": [
+        85,
+        78,
+        7
+      ],
+      "future-architect/vuls": [
+        62,
+        58,
+        4
+      ],
+      "gravitational/teleport": [
+        76,
+        68,
+        6
+      ],
+      "internetarchive/openlibrary": [
+        91,
+        82,
+        8
+      ],
+      "navidrome/navidrome": [
+        57,
+        52,
+        3
+      ],
+      "protonmail/webclients": [
+        65,
+        55,
+        5
+      ],
+      "qutebrowser/qutebrowser": [
+        79,
+        73,
+        4
+      ],
+      "tutao/tutanota": [
+        20,
+        4,
+        1
+      ]
+    },
+    "repo_language": {
+      "go": [
+        280,
+        256,
+        20
+      ],
+      "js": [
+        165,
+        145,
+        10
+      ],
+      "python": [
+        266,
+        237,
+        20
+      ],
+      "ts": [
+        20,
+        4,
+        1
+      ]
+    }
+  },
+  "dropped": 89,
+  "fixed_outcome_examples": {
+    "0": {
+      "retained_passes": [
+        0,
+        0
+      ],
+      "retained_score": [
+        "0",
+        "0"
+      ]
+    },
+    "182": {
+      "retained_passes": [
+        93,
+        182
+      ],
+      "retained_score": [
+        "31/214",
+        "91/321"
+      ]
+    },
+    "365": {
+      "retained_passes": [
+        276,
+        365
+      ],
+      "retained_score": [
+        "46/107",
+        "365/642"
+      ]
+    },
+    "548": {
+      "retained_passes": [
+        459,
+        548
+      ],
+      "retained_score": [
+        "153/214",
+        "274/321"
+      ]
+    },
+    "731": {
+      "retained_passes": [
+        642,
+        642
+      ],
+      "retained_score": [
+        "1",
+        "1"
+      ]
+    }
+  },
+  "joint_counts": {
+    "all": {
+      "0000": 11,
+      "0110": 3,
+      "1000": 375,
+      "1010": 38,
+      "1011": 22,
+      "1100": 42,
+      "1110": 135,
+      "1111": 16
+    },
+    "hard": {
+      "1000": 25,
+      "1010": 4,
+      "1011": 2,
+      "1100": 3,
+      "1110": 16,
+      "1111": 1
+    }
+  },
+  "joint_flag_order": [
+    "prompt_strip",
+    "test_sets",
+    "test_patch",
+    "reference_patch"
+  ],
+  "list_fields": {
+    "fail_to_pass": {
+      "order_only": 0,
+      "sequence": 176,
+      "set": 176
+    },
+    "pass_to_pass": {
+      "order_only": 11,
+      "sequence": 58,
+      "set": 47
+    },
+    "selected_test_files_to_run": {
+      "order_only": 0,
+      "sequence": 83,
+      "set": 83
+    }
+  },
+  "prompt_fields": {
+    "interface": {
+      "raw": 581,
+      "strip": 576,
+      "whitespace_collapsed": 576
+    },
+    "problem_statement": {
+      "raw": 547,
+      "strip": 529,
+      "whitespace_collapsed": 510
+    },
+    "requirements": {
+      "raw": 592,
+      "strip": 583,
+      "whitespace_collapsed": 583
+    }
+  },
+  "raw_field_changes": {
+    "base_commit": 0,
+    "before_repo_set_cmd": 642,
+    "dockerhub_tag": 0,
+    "fail_to_pass": 635,
+    "instance_id": 0,
+    "interface": 581,
+    "issue_categories": 0,
+    "issue_specificity": 0,
+    "pass_to_pass": 63,
+    "patch": 38,
+    "problem_statement": 547,
+    "repo": 0,
+    "repo_language": 0,
+    "requirements": 592,
+    "selected_test_files_to_run": 83,
+    "test_patch": 214
+  },
+  "roster": [
+    731,
+    642,
+    51
+  ],
+  "source_revision": "2d52cb3df914a3fcf80c7f66738b3a88ae37fc50",
+  "source_sha256": {
+    "default": "1067f72c1f43bbc578276888625db3b836cebb535546c9eaf824c5d5dd104a7f",
+    "hard": "abe9b2280ae470ae5742698979855e40ecc5c83c7aa6c679afb4ee964e951d3c",
+    "v1": "c8cd7115496ad4e9a8b21d088cef576a65bf821bb542b24336f13f714cef13f8"
+  }
+}
