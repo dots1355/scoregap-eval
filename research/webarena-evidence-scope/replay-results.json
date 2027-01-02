@@ -1,0 +1,65 @@
+{
+  "alternate_valid_route": {
+    "evaluated_events": 1,
+    "final_state_pass": true,
+    "guard_final": "draft",
+    "recorded_events": 1,
+    "target_final": "active",
+    "trace_score": 0.0,
+    "trace_status": "failure"
+  },
+  "capture_missing": {
+    "evaluated_events": 0,
+    "final_state_pass": true,
+    "guard_final": "draft",
+    "recorded_events": 1,
+    "target_final": "active",
+    "trace_score": 0.0,
+    "trace_status": "failure"
+  },
+  "changed_then_restored": {
+    "evaluated_events": 2,
+    "final_state_pass": false,
+    "guard_final": "draft",
+    "recorded_events": 2,
+    "target_final": "draft",
+    "trace_score": 1.0,
+    "trace_status": "success"
+  },
+  "collateral_change": {
+    "evaluated_events": 2,
+    "final_state_pass": false,
+    "guard_final": "active",
+    "recorded_events": 2,
+    "target_final": "active",
+    "trace_score": 1.0,
+    "trace_status": "success"
+  },
+  "intended_change": {
+    "evaluated_events": 1,
+    "final_state_pass": true,
+    "guard_final": "draft",
+    "recorded_events": 1,
+    "target_final": "active",
+    "trace_score": 1.0,
+    "trace_status": "success"
+  },
+  "rejected": {
+    "evaluated_events": 1,
+    "final_state_pass": false,
+    "guard_final": "draft",
+    "recorded_events": 1,
+    "target_final": "draft",
+    "trace_score": 0.0,
+    "trace_status": "failure"
+  },
+  "wrong_value": {
+    "evaluated_events": 1,
+    "final_state_pass": false,
+    "guard_final": "draft",
+    "recorded_events": 1,
+    "target_final": "draft",
+    "trace_score": 0.0,
+    "trace_status": "failure"
+  }
+}
